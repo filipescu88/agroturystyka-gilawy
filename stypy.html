@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17350584286"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17350584286');
+  </script>
+
+  <!-- PostHog -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_viyBh6a5u47PLYNjKdWkm2vDEg25r6kVnGtECacyVh4t', {
+      api_host: 'https://eu.i.posthog.com',
+      person_profiles: 'identified_only',
+      autocapture: true,
+      capture_pageview: true,
+      capture_pageleave: true,
+      enable_heatmaps: true,
+      capture_dead_clicks: true,
+      loaded: function (ph) {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var gclid = params.get('gclid') || params.get('gbraid') || params.get('wbraid');
+          var utmSource = params.get('utm_source');
+          var sessionProps = {};
+          if (gclid) {
+            sessionProps.from_google_ads = true;
+            sessionProps.gclid = gclid;
+          } else if (utmSource && /google|adwords|gads/i.test(utmSource)) {
+            sessionProps.from_google_ads = true;
+          }
+          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+            if (params.get(k)) sessionProps[k] = params.get(k);
+          });
+          if (Object.keys(sessionProps).length > 0) {
+            ph.register_for_session(sessionProps);
+          }
+        } catch (e) {}
+      }
+    });
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokal na stypę i konsolację — Olsztyn, Pasym, Szczytno | Giławy</title>
+  <meta name="description" content="Kameralna organizacja stypy i obiadu po pogrzebie do 30 osób na wyłączność w Giławach (10–25 min z Olsztyna, Pasymia, Purdy, Barczewa i Szczytna). Cisza i takt.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Agroturystyka Giławy">
+  <meta property="og:title" content="Organizacja stypy i konsolacji (do 30 osób) na wyłączność | Agroturystyka Giławy">
+  <meta property="og:description" content="Spokojny obiad po pogrzebie w dyskretnym siedlisku pod lasem. Sala na wyłączność, tradycyjna domowa kuchnia, szybkie terminy, bezpłatny parking i opcja noclegu.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gilawy.pl/stypy.html">
+  <meta property="og:image" content="https://gilawy.pl/assets/img/foto-03.webp">
+  <meta property="og:image:alt" content="Agroturystyka Giławy — spokojna jadalnia na kameralną stypę i konsolację w okolicach Olsztyna">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lokal na stypę i konsolację — Olsztyn, Pasym, Szczytno | Giławy">
+  <meta name="twitter:description" content="Kameralny obiad po pogrzebie do 30 osób na wyłączność. Cisza pod lasem, szybkie terminy, domowa kuchnia i noclegi dla bliskich z daleka.">
+  <meta name="twitter:image" content="https://gilawy.pl/assets/img/foto-03.webp">
+  <link rel="canonical" href="https://gilawy.pl/stypy.html">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#222b29">
+  <link rel="preload" as="image" href="assets/img/foto-06.webp" fetchpriority="high">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+        media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@300;400;600;700&display=swap">
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["EventVenue", "LodgingBusiness"],
+        "@id": "https://gilawy.pl/#venue",
+        "name": "Agroturystyka Giławy — Organizacja Styp i Konsolacji na Warmii",
+        "alternateName": "Agroturystyka Giławy",
+        "description": "Dyskretna i spokojna organizacja styp, konsolacji oraz obiadów po pogrzebie do ok. 30 osób na wyłączność w Giławach (gm. Purda, 10–25 min z Pasymia, Purdy, Barczewa, Szczytna i Olsztyna). Prywatna jadalnia, domowa kuchnia, szybkie terminy, bezpłatny parking i noclegi dla rodziny z daleka.",
+        "image": [
+          "https://gilawy.pl/assets/img/foto-03.webp",
+          "https://gilawy.pl/assets/img/foto-06.webp",
+          "https://gilawy.pl/assets/img/foto-02.webp"
+        ],
+        "url": "https://gilawy.pl/stypy.html",
+        "sameAs": [
+          "https://www.booking.com/hotel/pl/agroturystyka-gilawy.pl.html"
+        ],
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=53.72653514861423%2C20.7880292513791",
+        "telephone": "+48512720750",
+        "email": "agroturystyka@gilawy.pl",
+        "maximumAttendeeCapacity": 30,
+        "numberOfRooms": 3,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Giławy 75",
+          "postalCode": "11-030",
+          "addressLocality": "Giławy",
+          "addressRegion": "warmińsko-mazurskie",
+          "addressCountry": "PL"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 53.726535,
+          "longitude": 20.788029
+        },
+        "areaServed": [
+          {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+              "@type": "GeoCoordinates",
+              "latitude": 53.726535,
+              "longitude": 20.788029
+            },
+            "geoRadius": "30000"
+          },
+          { "@type": "City", "name": "Olsztyn" },
+          { "@type": "City", "name": "Pasym" },
+          { "@type": "City", "name": "Barczewo" },
+          { "@type": "City", "name": "Szczytno" },
+          { "@type": "City", "name": "Biskupiec" },
+          { "@type": "AdministrativeArea", "name": "Gmina Purda" },
+          { "@type": "AdministrativeArea", "name": "Gmina Dźwierzuty" },
+          { "@type": "Place", "name": "Giławy" },
+          { "@type": "Place", "name": "Klebark Wielki" }
+        ],
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Prywatna sala na stypę na wyłączność do 30 osób", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Cicha lokalizacja pod lasem bez obcych gości", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Bezpłatny parking bezpośrednio przy wejściu", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Noclegi dla rodziny z daleka (3 klimatyzowane apartamenty, do 14 osób)", "value": true }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "9.4",
+          "bestRating": "10",
+          "reviewCount": "20"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Agroturystyka Giławy",
+            "item": "https://gilawy.pl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Stypy i konsolacje",
+            "item": "https://gilawy.pl/stypy.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Z jakim wyprzedzeniem możecie zorganizować stypę lub obiad po pogrzebie?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rozumiemy, że organizacja konsolacji odbywa się zwykle w bardzo krótkim czasie. Jeśli termin jest wolny, jesteśmy w stanie przygotować stypę nawet w ciągu 1–2 dni — prosimy o bezpośredni telefon pod numer +48 512 720 750, od razu potwierdzimy dostępność."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ile osób pomieści lokal na stypę w Giławach?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Organizujemy kameralne stypy i konsolacje dla rodzin do ok. 30 osób. Cała przestrzeń jadalni oraz przyległy salon na parterze są w tym czasie wyłącznie do dyspozycji Państwa rodziny."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy podczas konsolacji w obiekcie są inni goście?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nie — zapewniamy pełną prywatność i dyskrecję. W czasie obiadu po pogrzebie cały parter oraz otoczenie domu należą wyłącznie do Państwa rodziny, z dala od gwaru miejskich restauracji."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jak wygląda menu na tradycyjny obiad po pogrzebie?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Przygotowujemy sprawdzony, tradycyjny domowy obiad: gorący rosół lub inną wybraną zupę, ciepłe danie główne z dodatkami oraz kącik kawowo-herbaciany i ciasto. Na życzenie przygotowujemy także ciepłą kolację lub zimną płytę oraz uwzględniamy potrzeby dietetyczne."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy możemy przynieść własne ciasto na konsolację?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak — na życzenie możemy podać Państwa ciasta lub przygotować słodki poczęstunek po naszej stronie. Wszystko ustalamy spokojnie i elastycznie podczas krótkiej rozmowy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy rodzina przyjeżdżająca na pogrzeb z daleka może u Was przenocować?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak. Na piętrze udostępniamy 3 niezależne, klimatyzowane apartamenty dwupokojowe z prywatnymi łazienkami (łącznie do 14 miejsc noclegowych), dzięki czemu bliscy z innych miast nie muszą wracać tego samego dnia w długą trasę."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jak wygląda dojazd i parking dla osób starszych?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dom znajduje się przy ulicy Giławy 75 (gm. Purda), z bezpłatnym parkingiem bezpośrednio przy wejściu — bez konieczności dalekiego chodzenia. Dojazd zajmuje 2–5 min z parafii w Giławach, ok. 10 min z Pasymia, 15 min z Purdy i Klebarka, 15–20 min z Barczewa oraz 20–25 min ze Szczytna i Olsztyna."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --pine: #222b29;
+      --pine-2: #2d3835;
+      --pine-3: #3b4744;
+      --stone: #616b68;
+      --stone-soft: #eaece9;
+      --bronze: #a58f6e;
+      --bronze-2: #d6c5aa;
+      --paper: #f8f7f4;
+      --linen: #efede8;
+      --ink: #272928;
+      --muted: #5f6361;
+      --white: #ffffff;
+      --radius: 16px;
+      --maxw: 1100px;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Nunito Sans", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+    body { font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.72; font-size: 17px; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: 22px; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.12; text-wrap: balance; }
+    h2 { font-size: clamp(1.95rem, 4vw, 2.9rem); }
+    h3 { font-size: 1.4rem; }
+    p, li, dd { text-wrap: pretty; text-align: left; }
+    .kicker { text-transform: uppercase; letter-spacing: 3px; font-size: .76rem; font-weight: 700; color: var(--stone); margin-bottom: .6rem; }
+    .dark .kicker { color: var(--bronze-2); }
+    .icon { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .92rem 1.65rem; border-radius: 999px; font-weight: 700; font-size: 1rem; transition: transform .15s, box-shadow .15s, background .15s, border-color .15s; cursor: pointer; border: 2px solid transparent; text-align: center; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-bronze { background: linear-gradient(135deg, var(--bronze-2), var(--bronze)); color: var(--pine); box-shadow: 0 8px 24px rgba(34,43,41,.22); }
+    .btn-bronze:hover { box-shadow: 0 12px 28px rgba(34,43,41,.32); }
+    .btn-pine { background: var(--pine); color: var(--white); box-shadow: 0 8px 22px rgba(34,43,41,.18); }
+    .btn-pine:hover { background: var(--pine-2); }
+    .btn-ghost { border-color: rgba(255,255,255,.55); color: var(--white); background: rgba(34,43,41,.3); }
+    .btn-ghost:hover { background: rgba(255,255,255,.12); }
+    .btn-line { border-color: var(--pine-3); color: var(--pine); }
+    .btn-line:hover { background: var(--pine); color: var(--white); }
+    .btn-lg { padding: 1.05rem 1.95rem; font-size: 1.04rem; }
+
+    /* header */
+    .top { position: fixed; inset: 0 0 auto 0; z-index: 50; background: rgba(248,247,244,.94); backdrop-filter: blur(12px); color: var(--pine); border-bottom: 1px solid rgba(34,43,41,.1); }
+    .top .container { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 1rem; }
+    .brand { font-family: var(--serif); font-size: 1.4rem; font-weight: 700; line-height: 1; color: var(--pine); }
+    .brand small { display: block; font-family: var(--sans); font-size: .68rem; letter-spacing: 2px; text-transform: uppercase; color: var(--stone); font-weight: 700; margin-top: 3px; }
+    .top-actions { display: flex; gap: .9rem; align-items: center; }
+    .top-actions .btn { padding: .55rem 1.2rem; font-size: .9rem; }
+    .top-link { font-size: .92rem; font-weight: 600; color: var(--pine-2); }
+    .top-link:hover { color: var(--bronze); }
+
+    /* hero */
+    .hero { position: relative; min-height: 88svh; display: flex; align-items: center; color: var(--white); background: var(--pine) url("assets/img/foto-06.webp") center 55%/cover no-repeat; padding: 112px 0 74px; overflow: hidden; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, rgba(24,31,29,.92) 0%, rgba(28,36,34,.82) 55%, rgba(28,36,34,.58) 100%); }
+    .hero .container { position: relative; }
+    .hero-inner { max-width: 740px; }
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; font-size: .82rem; color: rgba(255,255,255,.74); margin-bottom: .9rem; }
+    .breadcrumb a { color: rgba(255,255,255,.86); text-decoration: underline; text-underline-offset: 3px; }
+    .breadcrumb a:hover { color: var(--bronze-2); }
+    .badge { display: inline-flex; align-items: center; gap: .5rem; padding: .42rem 1rem; border: 1px solid rgba(214,197,170,.5); border-radius: 999px; color: var(--bronze-2); font-size: .83rem; font-weight: 600; letter-spacing: .5px; margin-bottom: 1.25rem; background: rgba(24,31,29,.5); }
+    .hero h1 { font-size: clamp(2.45rem, 5.8vw, 4.35rem); color: var(--white); margin-bottom: 1.1rem; }
+    .hero h1 em { color: var(--bronze-2); font-style: italic; }
+    .hero .lead { font-size: clamp(1.02rem, 1.9vw, 1.18rem); max-width: 640px; color: rgba(255,255,255,.92); margin-bottom: 1.8rem; }
+
+    .hero-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; max-width: 620px; margin-bottom: 2rem; }
+    .pillar { padding: .85rem 1rem; border-radius: 14px; background: rgba(255,255,255,.08); border: 1px solid rgba(214,197,170,.26); backdrop-filter: blur(6px); }
+    .pillar b { display: block; font-family: var(--serif); font-size: 1.55rem; line-height: 1.08; color: var(--bronze-2); }
+    .pillar span { font-size: .82rem; color: rgba(255,255,255,.86); }
+
+    .hero-cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 1.8rem; }
+    .hero-facts { display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; font-size: .93rem; color: rgba(255,255,255,.88); list-style: none; }
+    .hero-facts li { display: flex; align-items: center; gap: .45rem; }
+    .hero-facts .icon { color: var(--bronze-2); }
+
+    /* sections */
+    section { padding: 82px 0; }
+    .dark { background: var(--pine); color: var(--white); }
+    .dark h2, .dark h3 { color: var(--white); }
+    .linen { background: var(--linen); }
+    .section-head { max-width: 720px; margin: 0 auto 2.8rem; text-align: center; }
+    .section-head p { color: var(--muted); margin-top: .85rem; text-align: center; }
+    .dark .section-head p { color: rgba(255,255,255,.78); }
+
+    /* story */
+    .story { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; }
+    .story-text p + p { margin-top: 1rem; }
+    .story-text h2 { margin-bottom: 1.15rem; }
+    .story-note { margin-top: 1.5rem; padding: 1.1rem 1.3rem; border-left: 3px solid var(--bronze); background: var(--linen); border-radius: 0 12px 12px 0; font-size: .96rem; color: var(--pine); }
+    .story-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .story-photos img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); box-shadow: 0 16px 36px rgba(34,43,41,.14); cursor: zoom-in; transition: transform .25s ease; }
+    .story-photos img:hover { transform: translateY(-2px); }
+    .story-photos .tall { grid-row: span 2; aspect-ratio: 3/4.3; object-position: 28% center; }
+    .story-photos .sq { aspect-ratio: 4/3; }
+
+    /* timeline */
+    .timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; list-style: none; }
+    .timeline li { background: var(--pine-2); border: 1px solid rgba(214,197,170,.18); border-radius: var(--radius); padding: 1.7rem 1.45rem; }
+    .timeline .time { font-family: var(--serif); font-size: 1.5rem; color: var(--bronze-2); line-height: 1.1; margin-bottom: .65rem; }
+    .timeline h3 { font-size: 1.32rem; margin-bottom: .5rem; }
+    .timeline p { color: rgba(255,255,255,.82); font-size: .96rem; }
+
+    /* benefits */
+    .benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.3rem; }
+    .benefit { background: var(--white); border-radius: var(--radius); padding: 1.7rem 1.5rem; box-shadow: 0 6px 18px rgba(34,43,41,.06); border: 1px solid rgba(34,43,41,.07); }
+    .benefit .ico { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--stone-soft); color: var(--pine); margin-bottom: 1rem; border: 1px solid rgba(97,107,104,.2); }
+    .benefit .ico .icon { width: 22px; height: 22px; }
+    .benefit h3 { margin-bottom: .45rem; color: var(--pine); }
+    .benefit p { color: var(--muted); font-size: .96rem; }
+
+    /* location 30km */
+    .loc-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.2rem; align-items: stretch; }
+    .town-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; margin: 1.4rem 0 1.6rem; }
+    .town { background: var(--white); border-radius: 14px; padding: .95rem 1.1rem; border: 1px solid rgba(34,43,41,.09); display: flex; justify-content: space-between; align-items: center; gap: .8rem; }
+    .town strong { display: block; font-size: 1rem; color: var(--pine); }
+    .town small { display: block; font-size: .84rem; color: var(--muted); line-height: 1.3; }
+    .town-time { flex: none; font-weight: 700; font-size: .86rem; color: var(--pine); background: var(--stone-soft); padding: .3rem .75rem; border-radius: 999px; white-space: nowrap; }
+    .loc-note { font-size: .94rem; color: var(--muted); }
+    .map-box { display: flex; flex-direction: column; gap: .8rem; }
+    .map-box iframe { width: 100%; flex: 1; min-height: 360px; border: 0; border-radius: var(--radius); box-shadow: 0 14px 34px rgba(34,43,41,.11); }
+
+    /* gallery */
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .g-card { position: relative; border-radius: 14px; overflow: hidden; background: var(--pine); box-shadow: 0 10px 24px rgba(34,43,41,.1); cursor: zoom-in; margin: 0; }
+    .g-card img { width: 100%; height: 100%; aspect-ratio: 4/3; object-fit: cover; transition: transform .35s ease; }
+    .g-card.crop-left img { object-position: 28% center; }
+    .g-card:hover img { transform: scale(1.03); }
+    .g-card.wide { grid-column: span 2; }
+    .g-card.wide img { aspect-ratio: 16/9; }
+    .g-card figcaption { position: absolute; inset: auto 0 0 0; padding: 1.8rem 1rem .75rem; background: linear-gradient(180deg, transparent 0%, rgba(20,27,25,.88) 100%); color: var(--white); font-size: .88rem; font-weight: 600; line-height: 1.35; pointer-events: none; }
+
+    /* lightbox */
+    .lb { position: fixed; inset: 0; z-index: 100; background: rgba(16,22,20,.93); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 24px; }
+    .lb.open { display: flex; }
+    .lb img { max-width: min(1100px, 94vw); max-height: 84vh; border-radius: 14px; box-shadow: 0 20px 60px rgba(0,0,0,.6); object-fit: contain; }
+    .lb-cap { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); color: var(--white); background: rgba(24,31,29,.88); padding: .5rem 1.15rem; border-radius: 999px; font-size: .92rem; text-align: center; max-width: 90vw; }
+    .lb-close { position: fixed; top: 20px; right: 24px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28); background: rgba(24,31,29,.85); color: var(--white); font-size: 1.6rem; cursor: pointer; display: grid; place-items: center; line-height: 1; }
+
+    /* offer */
+    .offer { display: grid; grid-template-columns: 1.18fr .82fr; gap: 2rem; align-items: stretch; }
+    .offer-card { background: var(--white); border-radius: 22px; padding: 2.3rem; box-shadow: 0 14px 36px rgba(34,43,41,.09); border: 1.5px solid var(--bronze); position: relative; }
+    .offer-card .ribbon { position: absolute; top: -14px; left: 2.3rem; background: var(--pine); color: var(--bronze-2); font-size: .76rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: .35rem .95rem; border-radius: 999px; }
+    .offer-card h3 { font-size: 1.95rem; margin-bottom: .35rem; color: var(--pine); }
+    .offer-card .sub { color: var(--muted); margin-bottom: 1.4rem; }
+    .checks { list-style: none; display: grid; gap: .65rem; margin-bottom: 1.8rem; }
+    .checks li { display: flex; gap: .65rem; align-items: flex-start; }
+    .checks .icon { color: var(--stone); margin-top: .28rem; }
+    .price-note { background: var(--linen); border-radius: 12px; padding: 1.05rem 1.25rem; margin-bottom: 1.6rem; font-size: .96rem; }
+    .price-note b { color: var(--pine); }
+    .offer-side { background: var(--pine); color: var(--white); border-radius: 22px; padding: 2.2rem; display: flex; flex-direction: column; justify-content: center; }
+    .offer-side h3 { color: var(--white); margin-bottom: .8rem; font-size: 1.7rem; }
+    .offer-side p { color: rgba(255,255,255,.84); margin-bottom: 1.2rem; }
+    .side-list { list-style: none; display: grid; gap: .55rem; margin-bottom: 1.6rem; font-size: .95rem; color: rgba(255,255,255,.9); }
+    .side-list li { display: flex; gap: .55rem; align-items: flex-start; }
+    .side-list .icon { color: var(--bronze-2); margin-top: .25rem; }
+
+    /* contact cards & form */
+    .contact-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .ccard { display: flex; flex-direction: column; align-items: center; gap: .3rem; text-align: center; padding: 1.55rem 1rem; border-radius: var(--radius); background: var(--pine); color: var(--white); transition: transform .15s, background .15s; }
+    .ccard:hover { transform: translateY(-2px); background: var(--pine-2); }
+    .ccard .icon { width: 28px; height: 28px; color: var(--bronze-2); margin-bottom: .3rem; }
+    .ccard b { font-size: 1.05rem; }
+    .ccard span { font-size: .9rem; opacity: .82; }
+
+    .cf-card { margin-top: 2rem; background: var(--white); border-radius: 20px; padding: 2rem; box-shadow: 0 12px 30px rgba(34,43,41,.08); border: 1px solid rgba(34,43,41,.1); max-width: 780px; margin-inline: auto; }
+    .cf-card h3 { font-size: 1.6rem; margin-bottom: .35rem; color: var(--pine); }
+    .cf-card .cf-lead { color: var(--muted); font-size: .95rem; margin-bottom: 1.4rem; }
+    .cf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+    .cf-field { display: flex; flex-direction: column; gap: .3rem; }
+    .cf-field--full { grid-column: 1 / -1; }
+    .cf-field label { font-size: .85rem; font-weight: 700; color: var(--pine); }
+    .cf-field input, .cf-field select, .cf-field textarea { width: 100%; font-family: var(--sans); font-size: .96rem; color: var(--ink); background: var(--paper); border: 1.5px solid rgba(34,43,41,.18); border-radius: 10px; padding: .7rem .85rem; transition: border-color .2s, box-shadow .2s, background .2s; }
+    .cf-field input:focus, .cf-field select:focus, .cf-field textarea:focus { outline: none; background: #fff; border-color: var(--stone); box-shadow: 0 0 0 3px rgba(97,107,104,.16); }
+    .cf-field textarea { resize: vertical; min-height: 88px; }
+    .cf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
+    .cf-actions { margin-top: 1.1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+    .cf-note { font-size: .82rem; color: var(--muted); flex: 1; min-width: 200px; }
+    .cf-status { margin-top: 1rem; font-size: .93rem; line-height: 1.5; border-radius: 10px; }
+    .cf-status:empty { display: none; }
+    .cf-status--pending { background: var(--linen); color: var(--pine); padding: .75rem 1rem; }
+    .cf-status--ok { background: #e8f3e8; color: #244a29; border: 1px solid #b8d8ba; padding: .85rem 1rem; }
+    .cf-status--error { background: #fbeae7; color: #7f291c; border: 1px solid #ebbdb5; padding: .85rem 1rem; }
+    .cf-status a { color: inherit; font-weight: 700; text-decoration: underline; }
+    .cf-card .btn[disabled] { opacity: .65; cursor: wait; transform: none; }
+
+    /* faq */
+    .faq { max-width: 790px; margin: 0 auto; display: grid; gap: .8rem; }
+    .faq details { background: var(--white); border-radius: 14px; padding: 1.15rem 1.45rem; box-shadow: 0 4px 12px rgba(34,43,41,.06); border: 1px solid rgba(34,43,41,.07); }
+    .faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 1rem; color: var(--pine); }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--bronze); font-size: 1.45rem; line-height: 1; }
+    .faq details[open] summary::after { content: "–"; }
+    .faq details p { margin-top: .75rem; color: var(--muted); }
+
+    /* final cta */
+    .final { text-align: center; background: var(--pine) url("assets/img/foto-06.webp") center/cover; position: relative; color: var(--white); }
+    .final::before { content: ""; position: absolute; inset: 0; background: rgba(24,31,29,.88); }
+    .final .container { position: relative; }
+    .final h2 { color: var(--white); margin-bottom: 1rem; }
+    .final p { max-width: 620px; margin: 0 auto 1.8rem; color: rgba(255,255,255,.88); text-align: center; }
+    .final .hero-cta { justify-content: center; }
+
+    footer.site { background: #171e1c; color: rgba(255,255,255,.76); padding: 2.4rem 0 6rem; font-size: .92rem; }
+    footer.site .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+    footer.site a:hover { color: var(--bronze-2); }
+
+    /* sticky mobile bar */
+    .mbar { position: fixed; inset: auto 0 0 0; z-index: 60; display: none; gap: .5rem; padding: .6rem .7rem calc(.6rem + env(safe-area-inset-bottom)); background: rgba(23,30,28,.96); border-top: 1px solid rgba(214,197,170,.2); }
+    .mbar a { flex: 1; padding: .8rem .5rem; font-size: .95rem; }
+
+    @media (max-width: 980px) {
+      .timeline, .benefits { grid-template-columns: 1fr 1fr; }
+      .gallery { grid-template-columns: 1fr 1fr; }
+      .g-card.wide { grid-column: span 2; }
+      .story, .offer, .loc-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      section { padding: 62px 0; }
+      .top-link { display: none; }
+      .top-actions .btn { padding: .5rem .95rem; font-size: .85rem; }
+      .hero-pillars { grid-template-columns: 1fr 1fr 1fr; gap: .5rem; }
+      .pillar { padding: .65rem .6rem; }
+      .pillar b { font-size: 1.25rem; }
+      .pillar span { font-size: .74rem; }
+      .timeline, .benefits, .contact-cards, .gallery, .town-grid, .cf-grid { grid-template-columns: 1fr; }
+      .cf-card { padding: 1.5rem 1.25rem; }
+      .g-card.wide { grid-column: span 1; }
+      .g-card.wide img { aspect-ratio: 4/3; }
+      .offer-card { padding: 2rem 1.4rem; }
+      .offer-card .ribbon { left: 1.4rem; }
+      .mbar { display: flex; }
+      .hero-cta .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+      <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+      <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M5 17a2 2 0 1 0 4 0M15 17a2 2 0 1 0 4 0M3 17v-5l2-5h14l2 5v5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="top">
+    <div class="container">
+      <a class="brand" href="/">Agroturystyka&nbsp;Giławy<small>Stypy i&nbsp;Konsolacje · Warmia</small></a>
+      <div class="top-actions">
+        <a class="top-link" href="#dojazd">Dojazd (30 km)</a>
+        <a class="top-link" href="#oferta">Zakres organizacji</a>
+        <a class="top-link" href="tel:+48512720750">+48 512 720 750</a>
+        <a class="btn btn-pine" href="tel:+48512720750">Zadzwoń</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="start">
+      <div class="container">
+        <div class="hero-inner">
+          <nav class="breadcrumb" aria-label="Ścieżka nawigacji">
+            <a href="/">Agroturystyka Giławy</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Stypy i&nbsp;konsolacje</span>
+          </nav>
+          <span class="badge"><svg class="icon"><use href="#i-shield"/></svg> Spokój, dyskrecja i&nbsp;szybkie terminy · Giławy, gm.&nbsp;Purda</span>
+          <h1>Organizacja stypy i&nbsp;konsolacji — <em>spokojny obiad po&nbsp;pogrzebie na&nbsp;wyłączność</em></h1>
+          <p class="lead">W&nbsp;trudnych chwilach po&nbsp;pożegnaniu bliskiej osoby zapewniamy ciche, kameralne miejsce wyłącznie dla&nbsp;Państwa rodziny (do&nbsp;ok.&nbsp;30 osób). Bez&nbsp;zgiełku restauracji i&nbsp;obcych gości — z&nbsp;tradycyjnym domowym obiadem, taktowną obsługą i&nbsp;wygodnym dojazdem z&nbsp;Olsztyna, Pasymia, Purdy, Barczewa i&nbsp;Szczytna.</p>
+
+          <div class="hero-pillars" aria-label="Najważniejsze informacje o organizacji stypy">
+            <div class="pillar"><b>do 30 osób</b><span>kameralna sala</span></div>
+            <div class="pillar"><b>Wyłączność</b><span>cisza i&nbsp;dyskrecja</span></div>
+            <div class="pillar"><b>Szybki termin</b><span>nawet 1–2 dni</span></div>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn-bronze btn-lg" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń: 512 720 750</a>
+            <a class="btn btn-ghost btn-lg" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Wyślij zapytanie o&nbsp;termin</a>
+          </div>
+
+          <ul class="hero-facts">
+            <li><svg class="icon"><use href="#i-utensils"/></svg> tradycyjny domowy obiad i&nbsp;kącik kawowy</li>
+            <li><svg class="icon"><use href="#i-car"/></svg> bezpłatny parking bezpośrednio przy wejściu</li>
+            <li><svg class="icon"><use href="#i-bed"/></svg> opcja noclegu dla&nbsp;rodziny z&nbsp;daleka (do&nbsp;14 osób)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPOKÓJ I DYSKRECJA -->
+    <section id="miejsce">
+      <div class="container story">
+        <div class="story-text">
+          <p class="kicker">Dyskrecja i&nbsp;cisza pod&nbsp;lasem</p>
+          <h2>Spokojne spotkanie rodzinne bez&nbsp;pośpiechu i&nbsp;obcych stolików</h2>
+          <p>Wiemy, jak wymagające jest przygotowanie <strong>stypy lub&nbsp;konsolacji</strong> w&nbsp;ciągu zaledwie kilku dni. W&nbsp;<strong>Agroturystyce Giławy</strong> przejmujemy na&nbsp;siebie spokojne przygotowanie stołu i&nbsp;ciepłego posiłku, aby rodzina mogła w&nbsp;ciszy i&nbsp;skupieniu pobyć razem po&nbsp;uroczystości pogrzebowej.</p>
+          <p>Nasz dom stoi na&nbsp;uboczu, w&nbsp;otoczeniu łąk i&nbsp;lasu. Podczas obiadu po&nbsp;pogrzebie cała jadalnia, przyległy salon z&nbsp;kominkiem oraz parking przed wejściem są <strong>wyłącznie do&nbsp;Państwa dyspozycji</strong> — nie&nbsp;ma tu gwaru publicznej restauracji ani&nbsp;przypadkowych osób.</p>
+          <p>Przygotowujemy tradycyjną, ciepłą, domową kuchnię (rosół, tradycyjne dania obiadowe, kawę, herbatę i&nbsp;ciasto). Bliscy, którzy przyjechali na&nbsp;pogrzeb z&nbsp;odległych stron Polski, mogą spokojnie zostać na&nbsp;noc w&nbsp;naszych trzech klimatyzowanych apartamentach z&nbsp;prywatnymi łazienkami.</p>
+          <div class="story-note"><strong>Wygoda dla&nbsp;osób starszych:</strong> jadalnia mieści się na&nbsp;parterze, a&nbsp;bezpłatny parking znajduje się bezpośrednio przed wejściem do&nbsp;domu — bez&nbsp;konieczności dalekiego chodzenia.</div>
+        </div>
+        <div class="story-photos">
+          <img class="tall" src="assets/img/foto-05.webp" width="900" height="1600" alt="Spokojny dom i wejście z parkingu w Agroturystyce Giławy — lokal na stypę" loading="lazy" decoding="async">
+          <img class="sq" src="assets/img/foto-03.webp" width="1920" height="1440" alt="Prywatna, jasna jadalnia na kameralną stypę i obiad po pogrzebie do 30 osób" loading="lazy" decoding="async">
+          <img class="sq" src="assets/img/foto-02.webp" width="1920" height="1440" alt="Cichy salon z sofami i kominkiem dostępny wyłącznie dla rodziny podczas konsolacji" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- PROSTY PROCES -->
+    <section class="dark" id="jak-dzialamy">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Bez zbędnych formalności</p>
+          <h2>Jak przebiega organizacja stypy w&nbsp;Giławach?</h2>
+          <p>Wszystko można ustalić podczas jednej krótkiej rozmowy telefonicznej.</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="time">01 · Krótki telefon</div>
+            <h3>Potwierdzenie terminu i&nbsp;liczby osób</h3>
+            <p>Prosimy o&nbsp;telefon pod&nbsp;+48&nbsp;512&nbsp;720&nbsp;750. Od&nbsp;razu potwierdzimy dostępność dnia i&nbsp;godziny — także w&nbsp;krótkim terminie 1–2 dni.</p>
+          </li>
+          <li>
+            <div class="time">02 · Ustalenie menu</div>
+            <h3>Tradycyjny obiad dopasowany do&nbsp;rodziny</h3>
+            <p>Wspólnie wybierzemy zupę, ciepłe danie obiadowe, napoje oraz kwestię ciast i&nbsp;ewentualnych noclegów dla&nbsp;bliskich z&nbsp;daleka.</p>
+          </li>
+          <li>
+            <div class="time">03 · Spokojne spotkanie</div>
+            <h3>Gotowy stół na&nbsp;Państwa przyjazd</h3>
+            <p>Po&nbsp;ceremonii na&nbsp;cmentarzu wszystko czeka przygotowane. Podajemy gorący posiłek i&nbsp;zapewniamy cichą, taktowną obsługę.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CO ZAPEWNIAMY -->
+    <section class="linen" id="atuty">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Z&nbsp;szacunkiem i&nbsp;dbałością o&nbsp;spokój</p>
+          <h2>Dlaczego rodziny z&nbsp;okolic Olsztyna, Pasymia i&nbsp;Szczytna wybierają Giławy?</h2>
+        </div>
+        <div class="benefits">
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-shield"/></svg></div>
+            <h3>Pełna prywatność i&nbsp;cisza</h3>
+            <p>Sala, salon i&nbsp;otoczenie domu są wyłącznie dla&nbsp;Państwa rodziny. Brak muzyki, przypadkowych gości i&nbsp;restauracyjnego zgiełku.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-clock"/></svg></div>
+            <h3>Szybkie, elastyczne terminy</h3>
+            <p>Organizujemy stypy również w&nbsp;dni powszednie i&nbsp;w&nbsp;bardzo krótkim terminie. Godzinę podania obiadu dopasowujemy do&nbsp;przebiegu ceremonii.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-utensils"/></svg></div>
+            <h3>Tradycyjna domowa kuchnia</h3>
+            <p>Ciepły rosół lub&nbsp;zupa, tradycyjne dania obiadowe z&nbsp;świeżych składników z&nbsp;naszego gospodarstwa, kawa, herbata i&nbsp;ciasto.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-users"/></svg></div>
+            <h3>Kameralna przestrzeń do&nbsp;30 osób</h3>
+            <p>Przestronny parter pozwala usiąść przy wspólnym stole bez&nbsp;ścisku. W&nbsp;chłodniejsze dni palimy dyskretnie w&nbsp;kominku.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-car"/></svg></div>
+            <h3>Parking przy samym wejściu</h3>
+            <p>Duży, bezpłatny parking tuż przy drzwiach na&nbsp;posesji — duże ułatwienie dla&nbsp;seniorów i&nbsp;osób o&nbsp;ograniczonej mobilności.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-bed"/></svg></div>
+            <h3>Nocleg dla&nbsp;bliskich z&nbsp;daleka</h3>
+            <p>Trzy ciche, klimatyzowane apartamenty z&nbsp;prywatnymi łazienkami (do&nbsp;14 miejsc) dla&nbsp;rodziny przyjeżdżającej z&nbsp;innych miast.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOKALIZACJA 30 KM -->
+    <section id="dojazd">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Lokalizacja · Promień 30 km</p>
+          <h2>Spokojny dojazd z&nbsp;cmentarzy i&nbsp;parafii w&nbsp;okolicach Giław, Pasymia, Purdy, Barczewa, Szczytna i&nbsp;Olsztyna</h2>
+          <p>Agroturystyka Giławy (Giławy 75, gm.&nbsp;Purda) leży przy wygodnych drogach lokalnych — bez&nbsp;miejskich korków i&nbsp;problemu z&nbsp;zaparkowaniem samochodów konduktu.</p>
+        </div>
+        <div class="loc-grid">
+          <div>
+            <div class="town-grid">
+              <div class="town">
+                <div><strong>Giławy i&nbsp;okolice</strong><small>Parafia św. Jana Chrzciciela, cmentarz w&nbsp;Giławach</small></div>
+                <span class="town-time">2–5 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Pasym i&nbsp;gmina Pasym</strong><small>Tylkowo, Leleszki, Rusek Wielki (~10 km)</small></div>
+                <span class="town-time">ok. 10 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Purda i&nbsp;Klebark Wielki</strong><small>Marcinkowo, Prejłowo, Patryki (~14–18 km)</small></div>
+                <span class="town-time">ok. 15 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Barczewo i&nbsp;Wójtowo</strong><small>Cała gmina Barczewo (~15–20 km)</small></div>
+                <span class="town-time">15–20 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Dźwierzuty</strong><small>Gmina Dźwierzuty (~19 km)</small></div>
+                <span class="town-time">ok. 20 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Szczytno i&nbsp;okolice</strong><small>Dojazd przez Pasym (~24 km)</small></div>
+                <span class="town-time">20–25 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Olsztyn</strong><small>Pieczewo, Jaroty, Nagórki, cmentarze południowo-wschodnie (~22–28 km)</small></div>
+                <span class="town-time">ok. 25 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Biskupiec</strong><small>Okolice Biskupca (~27 km)</small></div>
+                <span class="town-time">25–30 min</span>
+              </div>
+            </div>
+            <p class="loc-note">📍 Adres do&nbsp;nawigacji dla&nbsp;rodziny: <strong>Giławy 75, 11-030 Giławy (gm.&nbsp;Purda)</strong>. Bezpłatny parking bezpośrednio na&nbsp;posesji.</p>
+          </div>
+          <div class="map-box">
+            <iframe
+              title="Mapa dojazdu — Agroturystyka Giławy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=20.620%2C53.630%2C20.960%2C53.820&amp;layer=mapnik&amp;marker=53.7265%2C20.7880"
+              loading="lazy"></iframe>
+            <a class="btn btn-line map-link" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/dir/?api=1&amp;destination=53.72653514861423%2C20.7880292513791">
+              <svg class="icon"><use href="#i-pin"/></svg> Wyznacz trasę w&nbsp;Google Maps →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZDJĘCIA -->
+    <section class="linen" id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Wnętrza i&nbsp;otoczenie</p>
+          <h2>Kameralna jadalnia, salon i&nbsp;spokojne siedlisko</h2>
+        </div>
+        <div class="gallery">
+          <figure class="g-card wide">
+            <img src="assets/img/foto-03.webp" width="1920" height="1440" alt="Jasna sala jadalniana na kameralną stypę i konsolację do 30 osób w Giławach" loading="lazy" decoding="async">
+            <figcaption>Prywatna jadalnia na&nbsp;parterze na&nbsp;wyłączność (do&nbsp;ok.&nbsp;30 osób)</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/foto-02.webp" width="1920" height="1440" alt="Spokojny salon z sofami i kominkiem dla rodziny" loading="lazy" decoding="async">
+            <figcaption>Przyległy salon z&nbsp;kominkiem i&nbsp;miejscem do&nbsp;spokojnej rozmowy</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/foto-06.webp" width="1920" height="1440" alt="Dom Agroturystyka Giławy w cichej okolicy wśród łąk i lasu" loading="lazy" decoding="async">
+            <figcaption>Ciche położenie pod&nbsp;lasem — z&nbsp;dala od&nbsp;miejskiego hałasu</figcaption>
+          </figure>
+          <figure class="g-card crop-left">
+            <img src="assets/img/foto-05.webp" width="900" height="1600" alt="Zadaszony taras i wejście z parkingu na parter" loading="lazy" decoding="async">
+            <figcaption>Wygodne wejście z&nbsp;parkingu oraz zadaszony taras</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/foto-01.webp" width="1920" height="1440" alt="Spokojny, klimatyzowany apartament dla rodziny przyjeżdżającej na pogrzeb z daleka" loading="lazy" decoding="async">
+            <figcaption>Opcjonalny nocleg w&nbsp;3 klimatyzowanych apartamentach (do&nbsp;14 osób)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZAKRES ORGANIZACJI -->
+    <section id="oferta">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Zakres organizacji</p>
+          <h2>Obiad po&nbsp;pogrzebie przygotowany z&nbsp;troską i&nbsp;taktem</h2>
+        </div>
+        <div class="offer">
+          <div class="offer-card">
+            <span class="ribbon">Konsolacja na&nbsp;wyłączność · Do 30 osób</span>
+            <h3>Kameralna stypa w&nbsp;Agroturystyce Giławy</h3>
+            <p class="sub">Giławy 75 (gm.&nbsp;Purda) · 10–25 min z&nbsp;Pasymia, Purdy, Barczewa, Szczytna i&nbsp;Olsztyna</p>
+            <ul class="checks">
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Sala na&nbsp;wyłączność:</strong> prywatna jadalnia i&nbsp;salon na&nbsp;parterze bez&nbsp;obecności obcych osób</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Tradycyjny domowy obiad:</strong> gorąca zupa (np.&nbsp;rosół), danie główne z&nbsp;dodatkami, kompot lub&nbsp;napoje</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Kącik kawowy i&nbsp;ciasto:</strong> świeżo parzona kawa, herbata oraz ciasta (z&nbsp;naszej kuchni lub&nbsp;Państwa)</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Wygoda i&nbsp;spokój:</strong> bezpłatny parking przy wejściu, bez&nbsp;sztywnego limitu czasu i&nbsp;pośpiechu</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Noclegi dla&nbsp;bliskich z&nbsp;daleka:</strong> 3 klimatyzowane apartamenty z&nbsp;prywatnymi łazienkami (do&nbsp;14 miejsc)</li>
+            </ul>
+            <div class="price-note"><b>Przejrzysta wycena od&nbsp;osoby</b> — ustalana indywidualnie podczas krótkiej rozmowy, w&nbsp;zależności od&nbsp;liczby gości i&nbsp;wybranego menu.</div>
+            <a class="btn btn-pine btn-lg" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń po&nbsp;szybką informację: 512 720 750</a>
+          </div>
+          <div class="offer-side">
+            <h3>Bezpośredni kontakt z&nbsp;gospodarzami</h3>
+            <p>Rozumiemy, że&nbsp;w&nbsp;tej sytuacji liczy się szybka, konkretna odpowiedź i&nbsp;spokój. Prosimy o&nbsp;telefon — od&nbsp;razu potwierdzimy wolny termin oraz pomożemy w&nbsp;doborze prostego, tradycyjnego menu.</p>
+            <ul class="side-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> Możliwość organizacji w&nbsp;krótkim terminie (1–2 dni)</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Uwzględnienie diet i&nbsp;potrzeb starszych osób</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Bezpośrednio z&nbsp;właścicielami, bez&nbsp;pośredników</li>
+            </ul>
+            <a class="btn btn-bronze" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Napisz wiadomość</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="linen" id="rezerwacja">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Kontakt w&nbsp;sprawie terminu</p>
+          <h2>Jak najszybciej ustalić organizację stypy?</h2>
+          <p>W&nbsp;pilnych sprawach najszybszą formą kontaktu jest telefon. Można też wysłać SMS lub&nbsp;wypełnić krótki formularz poniżej.</p>
+        </div>
+        <div class="contact-cards">
+          <a class="ccard" href="tel:+48512720750">
+            <svg class="icon"><use href="#i-phone"/></svg>
+            <b>Zadzwoń bezpośrednio</b>
+            <span>+48 512 720 750</span>
+          </a>
+          <a class="ccard" href="sms:+48512720750?&amp;body=Dzie%C5%84%20dobry%2C%20prosz%C4%99%20o%20informacj%C4%99%20o%20mo%C5%BCliwo%C5%9Bci%20organizacji%20stypy%20w%20Agroturystyce%20Gi%C5%82awy.%20Data%3A%20...%20Liczba%20os%C3%B3b%3A%20...">
+            <svg class="icon"><use href="#i-msg"/></svg>
+            <b>Wyślij SMS</b>
+            <span>otwórz gotową wiadomość</span>
+          </a>
+          <a class="ccard" href="mailto:agroturystyka@gilawy.pl?subject=Zapytanie%20o%20organizacj%C4%99%20stypy%20-%20Agroturystyka%20Gi%C5%82awy&amp;body=Dzie%C5%84%20dobry%2C%0A%0Aprosz%C4%99%20o%20informacj%C4%99%20o%20dost%C4%99pno%C5%9Bci%20terminu%20na%20obiad%20po%20pogrzebie%20(konsolacj%C4%99).%0A%0APlanowana%20data%20i%20godzina%3A%20%0AOrientacyjna%20liczba%20os%C3%B3b%3A%20%0ATelefon%20kontaktowy%3A%20">
+            <svg class="icon"><use href="#i-mail"/></svg>
+            <b>Napisz e-mail</b>
+            <span>agroturystyka@gilawy.pl</span>
+          </a>
+        </div>
+        <div class="cf-card">
+          <h3>Lub zostaw krótką wiadomość przez formularz</h3>
+          <p class="cf-lead">Oddzwonimy najszybciej jak to&nbsp;możliwe, aby potwierdzić termin i&nbsp;omówić szczegóły.</p>
+          <form class="js-contact-form" data-source="Stypa / Konsolacja" data-gads-event="stypa_kontakt" novalidate>
+            <div class="cf-grid">
+              <div class="cf-field">
+                <label for="sty-name">Imię *</label>
+                <input id="sty-name" type="text" name="name" placeholder="Imię" autocomplete="name" required>
+              </div>
+              <div class="cf-field">
+                <label for="sty-phone">Telefon *</label>
+                <input id="sty-phone" type="tel" name="phone" placeholder="np. 600 123 456" autocomplete="tel" required>
+              </div>
+              <div class="cf-field">
+                <label for="sty-email">E-mail (opcjonalnie)</label>
+                <input id="sty-email" type="email" name="email" placeholder="Opcjonalnie" autocomplete="email">
+              </div>
+              <div class="cf-field">
+                <label for="sty-date">Planowana data i&nbsp;godzina</label>
+                <input id="sty-date" type="text" data-field-label="Data i godzina" placeholder="np. czwartek, ok. 13:30">
+              </div>
+              <div class="cf-field">
+                <label for="sty-guests">Orientacyjna liczba osób</label>
+                <input id="sty-guests" type="text" data-field-label="Liczba osób" placeholder="np. ok. 20–25 osób">
+              </div>
+              <div class="cf-field">
+                <label for="sty-stay">Czy potrzebne noclegi dla&nbsp;rodziny?</label>
+                <select id="sty-stay" data-field-label="Noclegi">
+                  <option value="Nie">Nie, sam obiad</option>
+                  <option value="Tak">Tak, dla rodziny z daleka</option>
+                  <option value="Do ustalenia">Do ustalenia</option>
+                </select>
+              </div>
+              <div class="cf-field cf-field--full">
+                <label for="sty-msg">Dodatkowe informacje (opcjonalnie)</label>
+                <textarea id="sty-msg" name="message" rows="3" placeholder="Np. preferencje dotyczące menu lub godzina ceremonii..."></textarea>
+              </div>
+            </div>
+            <div class="cf-hp" aria-hidden="true">
+              <label for="sty-website">Strona WWW</label>
+              <input id="sty-website" type="text" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="cf-actions">
+              <button type="submit" class="btn btn-pine">Wyślij zapytanie o&nbsp;termin</button>
+              <span class="cf-note">Dane wykorzystujemy wyłącznie do&nbsp;kontaktu w&nbsp;sprawie zapytania.</span>
+            </div>
+            <div class="cf-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Najczęstsze pytania</p>
+          <h2>Praktyczne informacje o&nbsp;organizacji stypy i&nbsp;konsolacji</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Z&nbsp;jakim wyprzedzeniem możecie zorganizować stypę lub&nbsp;obiad po&nbsp;pogrzebie?</summary>
+            <p>Rozumiemy, że&nbsp;organizacja konsolacji odbywa się zwykle w&nbsp;bardzo krótkim czasie. Jeśli termin jest wolny, jesteśmy w&nbsp;stanie przygotować stypę nawet w&nbsp;ciągu 1–2 dni — prosimy o&nbsp;bezpośredni telefon pod&nbsp;numer <a href="tel:+48512720750" style="color:var(--pine);font-weight:700;text-decoration:underline">+48 512 720 750</a>, od&nbsp;razu potwierdzimy dostępność.</p>
+          </details>
+          <details>
+            <summary>Ile osób pomieści lokal na&nbsp;stypę w&nbsp;Giławach?</summary>
+            <p>Organizujemy kameralne stypy i&nbsp;konsolacje dla&nbsp;rodzin <strong>do&nbsp;ok.&nbsp;30 osób</strong>. Cała przestrzeń jadalni oraz przyległy salon na&nbsp;parterze są w&nbsp;tym czasie wyłącznie do&nbsp;dyspozycji Państwa rodziny.</p>
+          </details>
+          <details>
+            <summary>Czy podczas konsolacji w&nbsp;obiekcie są inni goście?</summary>
+            <p>Nie — zapewniamy pełną prywatność i&nbsp;dyskrecję. W&nbsp;czasie obiadu po&nbsp;pogrzebie cały parter oraz otoczenie domu należą wyłącznie do&nbsp;Państwa rodziny, z&nbsp;dala od&nbsp;gwaru miejskich restauracji.</p>
+          </details>
+          <details>
+            <summary>Jak wygląda menu na&nbsp;tradycyjny obiad po&nbsp;pogrzebie?</summary>
+            <p>Przygotowujemy sprawdzony, tradycyjny domowy obiad: gorący rosół lub&nbsp;inną wybraną zupę, ciepłe danie główne z&nbsp;dodatkami oraz kącik kawowo-herbaciany i&nbsp;ciasto. Na&nbsp;życzenie przygotowujemy także ciepłą kolację lub&nbsp;zimną płytę oraz uwzględniamy potrzeby dietetyczne.</p>
+          </details>
+          <details>
+            <summary>Czy możemy przynieść własne ciasto na&nbsp;konsolację?</summary>
+            <p>Tak — na&nbsp;życzenie możemy podać Państwa ciasta lub&nbsp;przygotować słodki poczęstunek po&nbsp;naszej stronie. Wszystko ustalamy spokojnie i&nbsp;elastycznie podczas krótkiej rozmowy.</p>
+          </details>
+          <details>
+            <summary>Czy rodzina przyjeżdżająca na&nbsp;pogrzeb z&nbsp;daleka może u&nbsp;Was przenocować?</summary>
+            <p>Tak. Na&nbsp;piętrze udostępniamy 3 niezależne, klimatyzowane apartamenty dwupokojowe z&nbsp;prywatnymi łazienkami (łącznie do&nbsp;14 miejsc noclegowych), dzięki czemu bliscy z&nbsp;innych miast nie&nbsp;muszą wracać tego samego dnia w&nbsp;długą trasę.</p>
+          </details>
+          <details>
+            <summary>Jak wygląda dojazd i&nbsp;parking dla&nbsp;osób starszych?</summary>
+            <p>Dom znajduje się przy ulicy <strong>Giławy 75 (gm.&nbsp;Purda)</strong>, z&nbsp;bezpłatnym parkingiem bezpośrednio przy wejściu — bez&nbsp;konieczności dalekiego chodzenia. Dojazd zajmuje 2–5 min z&nbsp;parafii w&nbsp;Giławach, ok.&nbsp;10 min z&nbsp;Pasymia, 15 min z&nbsp;Purdy i&nbsp;Klebarka, 15–20 min z&nbsp;Barczewa oraz 20–25 min ze&nbsp;Szczytna i&nbsp;Olsztyna.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final" id="final">
+      <div class="container">
+        <p class="kicker">Bezpośredni kontakt</p>
+        <h2>Jesteśmy do&nbsp;Państwa dyspozycji</h2>
+        <p>Prosimy o&nbsp;telefon — szybko potwierdzimy dostępność sali i&nbsp;spokojnie ustalimy wszystkie szczegóły obiadu po&nbsp;pogrzebie.</p>
+        <div class="hero-cta">
+          <a class="btn btn-bronze btn-lg" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń: 512 720 750</a>
+          <a class="btn btn-ghost btn-lg" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Wyślij wiadomość</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="container">
+      <div>© Agroturystyka&nbsp;Giławy · Giławy 75, 11-030 Giławy (gm.&nbsp;Purda, Warmia)</div>
+      <div><a href="/">Strona główna</a> · <a href="komunia.html">Komunie</a> · <a href="chrzciny.html">Chrzciny</a> · <a href="sylwester.html">Sylwester</a> · <a href="tel:+48512720750">+48 512 720 750</a></div>
+    </div>
+  </footer>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+    <button class="lb-close" id="lb-close" aria-label="Zamknij podgląd">×</button>
+    <img id="lb-img" src="" alt="">
+    <div class="lb-cap" id="lb-cap"></div>
+  </div>
+
+  <nav class="mbar" aria-label="Szybki kontakt">
+    <a class="btn btn-bronze" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń: 512 720 750</a>
+    <a class="btn btn-ghost" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Zapytaj</a>
+  </nav>
+
+  <!-- GoatCounter analytics -->
+  <script data-goatcounter="https://gilawy.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+
+  <script>
+    (function () {
+      function phCapture(eventName, props) {
+        if (window.posthog && typeof window.posthog.capture === 'function') {
+          window.posthog.capture(eventName, props || {});
+        }
+      }
+
+      document.querySelectorAll('a[href^="tel:"], a[href^="sms:"], a[href^="mailto:"]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          var method = a.getAttribute('href').split(':')[0];
+          if (typeof gtag === 'function') {
+            gtag('event', 'conversion', { 'send_to': 'AW-17350584286/WjOwCJOV_b8cEN7Ps9FA' });
+            gtag('event', 'stypa_kontakt', { method: method });
+          }
+          phCapture('stypa_kontakt', {
+            method: method,
+            href: a.getAttribute('href'),
+            label: (a.textContent || '').trim()
+          });
+        });
+      });
+
+      document.querySelectorAll('.map-link').forEach(function (a) {
+        a.addEventListener('click', function () {
+          phCapture('klik_mapa_trasa', { strona: 'stypy', href: a.getAttribute('href') });
+        });
+      });
+
+      var lb = document.getElementById('lb');
+      var lbImg = document.getElementById('lb-img');
+      var lbCap = document.getElementById('lb-cap');
+      var lbClose = document.getElementById('lb-close');
+      function closeLb() {
+        if (!lb) return;
+        lb.classList.remove('open');
+        lbImg.src = '';
+      }
+      document.querySelectorAll('.g-card, .story-photos img').forEach(function (item) {
+        item.addEventListener('click', function () {
+          var img = item.tagName === 'IMG' ? item : item.querySelector('img');
+          var cap = item.tagName === 'FIGURE' && item.querySelector('figcaption')
+            ? item.querySelector('figcaption').textContent.trim()
+            : (img ? img.alt : '');
+          if (img && lb) {
+            lbImg.src = img.getAttribute('src');
+            lbImg.alt = img.alt || '';
+            lbCap.textContent = cap || '';
+            lb.classList.add('open');
+            phCapture('klik_galeria_stypy', { src: img.getAttribute('src'), alt: cap });
+          }
+        });
+      });
+      if (lbClose) lbClose.addEventListener('click', closeLb);
+      if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          phCapture('klik_nawigacja', {
+            cel: a.getAttribute('href'),
+            label: (a.textContent || '').trim()
+          });
+        });
+      });
+
+      document.querySelectorAll('.faq details').forEach(function (det) {
+        det.addEventListener('toggle', function () {
+          if (det.open) {
+            var q = det.querySelector('summary') ? det.querySelector('summary').textContent.trim() : '';
+            phCapture('klik_faq', { pytanie: q });
+          }
+        });
+      });
+    })();
+  </script>
+  <script defer src="assets/js/contact-form.js"></script>
+</body>
+</html>

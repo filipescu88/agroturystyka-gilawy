@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17350584286"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17350584286');
+  </script>
+
+  <!-- PostHog -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_viyBh6a5u47PLYNjKdWkm2vDEg25r6kVnGtECacyVh4t', {
+      api_host: 'https://eu.i.posthog.com',
+      person_profiles: 'identified_only',
+      autocapture: true,
+      capture_pageview: true,
+      capture_pageleave: true,
+      enable_heatmaps: true,
+      capture_dead_clicks: true,
+      loaded: function (ph) {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var gclid = params.get('gclid') || params.get('gbraid') || params.get('wbraid');
+          var utmSource = params.get('utm_source');
+          var sessionProps = {};
+          if (gclid) {
+            sessionProps.from_google_ads = true;
+            sessionProps.gclid = gclid;
+          } else if (utmSource && /google|adwords|gads/i.test(utmSource)) {
+            sessionProps.from_google_ads = true;
+          }
+          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+            if (params.get(k)) sessionProps[k] = params.get(k);
+          });
+          if (Object.keys(sessionProps).length > 0) {
+            ph.register_for_session(sessionProps);
+          }
+        } catch (e) {}
+      }
+    });
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokal na chrzciny — Olsztyn, Pasym, Barczewo, Szczytno | Giławy</title>
+  <meta name="description" content="Kameralne chrzciny i obiad po chrzcie do 30 osób na wyłączność w Giławach (10–25 min z Olsztyna, Pasymia, Purdy, Barczewa i Szczytna). Sala, ogród i noclegi.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Agroturystyka Giławy">
+  <meta property="og:title" content="Lokal na chrzciny pod Olsztynem (do 30 osób) na wyłączność | Agroturystyka Giławy">
+  <meta property="og:description" content="Rodzinny obiad po chrzcie w spokojnym siedlisku na wyłączność: jasna jadalnia, salon z kominkiem, zadaszony taras, ogród, domowe menu i klimatyzowane pokoje dla gości.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gilawy.pl/chrzciny.html">
+  <meta property="og:image" content="https://gilawy.pl/assets/img/foto-06.webp">
+  <meta property="og:image:alt" content="Agroturystyka Giławy — dom i ogród na kameralne chrzciny w okolicach Olsztyna">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lokal na chrzciny — Olsztyn, Pasym, Barczewo, Szczytno | Giławy">
+  <meta name="twitter:description" content="Kameralne przyjęcie po chrzcie do 30 osób na wyłączność. Domowa kuchnia, spokój dla maluszka, zadaszony taras i opcja noclegu.">
+  <meta name="twitter:image" content="https://gilawy.pl/assets/img/foto-06.webp">
+  <link rel="canonical" href="https://gilawy.pl/chrzciny.html">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#243326">
+  <link rel="preload" as="image" href="assets/img/foto-06.webp" fetchpriority="high">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+        media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@300;400;600;700&display=swap">
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["EventVenue", "LodgingBusiness"],
+        "@id": "https://gilawy.pl/#venue",
+        "name": "Agroturystyka Giławy — Lokal i Sala na Chrzciny na Warmii",
+        "alternateName": "Agroturystyka Giławy",
+        "description": "Kameralne chrzciny i uroczysty obiad po chrzcie do ok. 30 osób na wyłączność w Giławach (gm. Purda, okolice Olsztyna, Pasymia, Barczewa i Szczytna). Jasna sala jadalniana, salon z kominkiem, zadaszony taras, zielony ogród, domowa kuchnia z eko gospodarstwa oraz 3 klimatyzowane apartamenty noclegowe.",
+        "image": [
+          "https://gilawy.pl/assets/img/foto-06.webp",
+          "https://gilawy.pl/assets/img/foto-05.webp",
+          "https://gilawy.pl/assets/img/foto-03.webp"
+        ],
+        "url": "https://gilawy.pl/chrzciny.html",
+        "sameAs": [
+          "https://www.booking.com/hotel/pl/agroturystyka-gilawy.pl.html"
+        ],
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=53.72653514861423%2C20.7880292513791",
+        "telephone": "+48512720750",
+        "email": "agroturystyka@gilawy.pl",
+        "maximumAttendeeCapacity": 30,
+        "numberOfRooms": 3,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Giławy 75",
+          "postalCode": "11-030",
+          "addressLocality": "Giławy",
+          "addressRegion": "warmińsko-mazurskie",
+          "addressCountry": "PL"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 53.726535,
+          "longitude": 20.788029
+        },
+        "areaServed": [
+          {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+              "@type": "GeoCoordinates",
+              "latitude": 53.726535,
+              "longitude": 20.788029
+            },
+            "geoRadius": "30000"
+          },
+          { "@type": "City", "name": "Olsztyn" },
+          { "@type": "City", "name": "Pasym" },
+          { "@type": "City", "name": "Barczewo" },
+          { "@type": "City", "name": "Szczytno" },
+          { "@type": "City", "name": "Biskupiec" },
+          { "@type": "AdministrativeArea", "name": "Gmina Purda" },
+          { "@type": "AdministrativeArea", "name": "Gmina Dźwierzuty" },
+          { "@type": "Place", "name": "Giławy" },
+          { "@type": "Place", "name": "Klebark Wielki" }
+        ],
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Sala na chrzciny i parter na wyłączność do 30 osób", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Salon z kominkiem, zadaszony taras i ogród", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Cichy pokój do karmienia i drzemki dziecka", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Bezpłatny parking na posesji", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Noclegi dla gości (3 klimatyzowane apartamenty, do 14 osób)", "value": true }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "9.4",
+          "bestRating": "10",
+          "reviewCount": "20"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Agroturystyka Giławy",
+            "item": "https://gilawy.pl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Chrzciny i obiad po chrzcie",
+            "item": "https://gilawy.pl/chrzciny.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Ile osób pomieści lokal na chrzciny w Agroturystyce Giławy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Komfortowo organizujemy kameralne przyjęcia po chrzcie do ok. 30 osób. Na czas uroczystości aranżujemy całą przestrzeń parteru (jasną jadalnię i salon z kominkiem) tak, aby było wygodnie bez ścisku — również dla gości z wózkiem dziecięcym."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy podczas chrzcin mamy salę i dom na wyłączność?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak — organizujemy tylko jedno przyjęcie dziennie. Cała jadalnia, salon z kominkiem, zadaszony taras i ogród należą wyłącznie do Waszej rodziny, bez hałasu obcych gości z innych imprez."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy jest spokojne miejsce do nakarmienia, przewinięcia lub uśpienia dziecka?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oczywiście! To jedna z największych zalet kameralnych chrzcin u nas — w każdej chwili rodzice mogą wyjść z maluszkiem do cichego, klimatyzowanego pokoju na piętrze lub na spokojny spacer z wózkiem po ogrodzie."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jak wygląda domowy obiad na chrzciny i czy możemy ustalić własne menu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Menu ustalamy indywidualnie z rodzicami. Przygotowujemy tradycyjny, domowy obiad z ekologicznych produktów z naszego gospodarstwa (zupa, drugie danie, dodatki, kącik kawowy, zimna płyta lub ciepła kolacja) oraz lekkie propozycje dla starszych dzieci i osób na diecie."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy możemy przywieźć własny tort na chrzest i dekoracje stołu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak — bez problemu przechowamy w chłodzie Wasz tort na chrzciny oraz domowe ciasta, a także pomożemy w ustawieniu subtelnych dekoracji stołu w wybranej kolorystyce."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy organizujecie chrzciny przez cały rok — również jesienią i zimą?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak! Przyjęcia po chrzcie odbywają się u nas przez cały rok. Wiosną i latem goście korzystają z zadaszonego tarasu i ogrodu, a w chłodniejsze miesiące dodatkowy klimat tworzy ciepły salon z kominkiem opalanym drewnem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy rodzice chrzestni i rodzina z daleka mogą zostać na noc?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak! Na piętrze mamy 3 niezależne, klimatyzowane apartamenty dwupokojowe z prywatnymi łazienkami (łącznie do 14 miejsc noclegowych), a kolejnego ranka możemy podać domowe śniadanie."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jak daleko jest do Giław z Olsztyna, Pasymia, Barczewa i Szczytna?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Giławy 75 (gm. Purda) leżą ok. 10 minut jazdy z Pasymia, 15 minut z Purdy i Klebarka Wielkiego, 15–20 minut z Barczewa, 20 minut z Dźwierzut, 20–25 minut ze Szczytna i ok. 25 minut z Olsztyna. Bezpłatny parking czeka tuż przy wejściu do domu."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --forest: #243326;
+      --forest-2: #2f4232;
+      --forest-3: #3e5541;
+      --sage: #6f846b;
+      --sage-soft: #e9efe6;
+      --gold: #c8a258;
+      --gold-2: #e6cb90;
+      --ivory: #fbf9f4;
+      --linen: #f2ece1;
+      --ink: #2c2a26;
+      --muted: #666159;
+      --white: #ffffff;
+      --radius: 18px;
+      --maxw: 1120px;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Nunito Sans", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+    body { font-family: var(--sans); color: var(--ink); background: var(--ivory); line-height: 1.7; font-size: 17px; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: 22px; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+    h2 { font-size: clamp(2rem, 4.2vw, 3.05rem); }
+    h3 { font-size: 1.45rem; }
+    p, li, dd, blockquote { text-wrap: pretty; text-align: left; }
+    .center, .center p { text-align: center; }
+    .kicker { text-transform: uppercase; letter-spacing: 3px; font-size: .78rem; font-weight: 700; color: var(--sage); margin-bottom: .6rem; }
+    .dark .kicker { color: var(--gold-2); }
+    .icon { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .95rem 1.65rem; border-radius: 999px; font-weight: 700; font-size: 1rem; transition: transform .15s, box-shadow .15s, background .15s, border-color .15s; cursor: pointer; border: 2px solid transparent; text-align: center; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: linear-gradient(135deg, var(--gold-2), var(--gold)); color: var(--forest); box-shadow: 0 10px 28px rgba(200,162,88,.32); }
+    .btn-gold:hover { box-shadow: 0 14px 34px rgba(200,162,88,.45); }
+    .btn-forest { background: var(--forest); color: var(--white); box-shadow: 0 10px 24px rgba(36,51,38,.2); }
+    .btn-forest:hover { background: var(--forest-2); }
+    .btn-ghost { border-color: rgba(255,255,255,.62); color: var(--white); background: rgba(36,51,38,.22); }
+    .btn-ghost:hover { background: rgba(255,255,255,.14); }
+    .btn-line { border-color: var(--forest-3); color: var(--forest); }
+    .btn-line:hover { background: var(--forest); color: var(--white); }
+    .btn-lg { padding: 1.08rem 2rem; font-size: 1.06rem; }
+
+    /* header */
+    .top { position: fixed; inset: 0 0 auto 0; z-index: 50; background: rgba(251,249,244,.92); backdrop-filter: blur(12px); color: var(--forest); border-bottom: 1px solid rgba(36,51,38,.1); }
+    .top .container { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 1rem; }
+    .brand { font-family: var(--serif); font-size: 1.4rem; font-weight: 700; line-height: 1; color: var(--forest); }
+    .brand small { display: block; font-family: var(--sans); font-size: .68rem; letter-spacing: 2px; text-transform: uppercase; color: var(--sage); font-weight: 700; margin-top: 3px; }
+    .top-actions { display: flex; gap: .9rem; align-items: center; }
+    .top-actions .btn { padding: .55rem 1.2rem; font-size: .9rem; }
+    .top-link { font-size: .92rem; font-weight: 600; color: var(--forest-2); }
+    .top-link:hover { color: var(--gold); }
+
+    /* hero */
+    .hero { position: relative; min-height: 96svh; display: flex; align-items: center; color: var(--white); background: var(--forest) url("assets/img/foto-06.webp") center 55%/cover no-repeat; padding: 112px 0 74px; overflow: hidden; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, rgba(25,38,27,.88) 0%, rgba(28,42,30,.72) 52%, rgba(28,42,30,.38) 100%); }
+    .hero .container { position: relative; }
+    .hero-inner { max-width: 740px; }
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; font-size: .82rem; color: rgba(255,255,255,.76); margin-bottom: .9rem; }
+    .breadcrumb a { color: rgba(255,255,255,.88); text-decoration: underline; text-underline-offset: 3px; }
+    .breadcrumb a:hover { color: var(--gold-2); }
+    .badge { display: inline-flex; align-items: center; gap: .5rem; padding: .45rem 1.05rem; border: 1px solid rgba(230,203,144,.6); border-radius: 999px; color: var(--gold-2); font-size: .84rem; font-weight: 700; letter-spacing: .5px; margin-bottom: 1.3rem; background: rgba(25,38,27,.45); backdrop-filter: blur(4px); }
+    .hero h1 { font-size: clamp(2.6rem, 6.4vw, 4.7rem); color: var(--white); margin-bottom: 1.15rem; }
+    .hero h1 em { color: var(--gold-2); font-style: italic; }
+    .hero .lead { font-size: clamp(1.04rem, 2vw, 1.22rem); max-width: 630px; color: rgba(255,255,255,.94); margin-bottom: 1.8rem; }
+
+    .hero-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; max-width: 620px; margin-bottom: 2rem; }
+    .pillar { padding: .85rem 1rem; border-radius: 14px; background: rgba(255,255,255,.1); border: 1px solid rgba(230,203,144,.32); backdrop-filter: blur(6px); }
+    .pillar b { display: block; font-family: var(--serif); font-size: 1.65rem; line-height: 1.05; color: var(--gold-2); }
+    .pillar span { font-size: .82rem; color: rgba(255,255,255,.88); }
+
+    .hero-cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 1.9rem; }
+    .hero-facts { display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; font-size: .94rem; color: rgba(255,255,255,.92); list-style: none; }
+    .hero-facts li { display: flex; align-items: center; gap: .45rem; }
+    .hero-facts .icon { color: var(--gold-2); }
+
+    /* sections */
+    section { padding: 86px 0; }
+    .dark { background: var(--forest); color: var(--white); }
+    .dark h2, .dark h3 { color: var(--white); }
+    .linen { background: var(--linen); }
+    .section-head { max-width: 730px; margin: 0 auto 3rem; text-align: center; }
+    .section-head p { color: var(--muted); margin-top: .85rem; text-align: center; }
+    .dark .section-head p { color: rgba(255,255,255,.78); }
+
+    /* story */
+    .story { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3.2rem; align-items: center; }
+    .story-text p + p { margin-top: 1rem; }
+    .story-text h2 { margin-bottom: 1.2rem; }
+    .story-quote { margin-top: 1.5rem; padding: 1.1rem 1.3rem; border-left: 3px solid var(--gold); background: var(--linen); border-radius: 0 14px 14px 0; font-size: .97rem; color: var(--forest); }
+    .story-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .story-photos img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); box-shadow: 0 18px 40px rgba(36,51,38,.14); cursor: zoom-in; transition: transform .25s ease; }
+    .story-photos img:hover { transform: translateY(-2px); }
+    .story-photos .tall { grid-row: span 2; aspect-ratio: 3/4.3; object-position: 28% center; }
+    .story-photos .sq { aspect-ratio: 4/3; }
+
+    /* timeline */
+    .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; list-style: none; }
+    .timeline li { background: var(--forest-2); border: 1px solid rgba(230,203,144,.2); border-radius: var(--radius); padding: 1.7rem 1.45rem; }
+    .timeline .time { font-family: var(--serif); font-size: 1.55rem; color: var(--gold-2); line-height: 1.1; margin-bottom: .65rem; }
+    .timeline h3 { font-size: 1.32rem; margin-bottom: .5rem; }
+    .timeline p { color: rgba(255,255,255,.82); font-size: .96rem; }
+
+    /* benefits */
+    .benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.3rem; }
+    .benefit { background: var(--white); border-radius: var(--radius); padding: 1.75rem 1.55rem; box-shadow: 0 6px 20px rgba(36,51,38,.07); border: 1px solid rgba(36,51,38,.06); }
+    .benefit .ico { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--sage-soft); color: var(--forest); margin-bottom: 1rem; border: 1px solid rgba(111,132,107,.25); }
+    .benefit .ico .icon { width: 24px; height: 24px; }
+    .benefit h3 { margin-bottom: .45rem; color: var(--forest); }
+    .benefit p { color: var(--muted); font-size: .96rem; }
+
+    /* location 30km */
+    .loc-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.2rem; align-items: stretch; }
+    .town-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; margin: 1.4rem 0 1.6rem; }
+    .town { background: var(--white); border-radius: 14px; padding: .95rem 1.1rem; border: 1px solid rgba(36,51,38,.09); display: flex; justify-content: space-between; align-items: center; gap: .8rem; }
+    .town strong { display: block; font-size: 1rem; color: var(--forest); }
+    .town small { display: block; font-size: .84rem; color: var(--muted); line-height: 1.3; }
+    .town-time { flex: none; font-weight: 700; font-size: .86rem; color: var(--forest); background: var(--sage-soft); padding: .3rem .75rem; border-radius: 999px; white-space: nowrap; }
+    .loc-note { font-size: .94rem; color: var(--muted); }
+    .map-box { display: flex; flex-direction: column; gap: .8rem; }
+    .map-box iframe { width: 100%; flex: 1; min-height: 360px; border: 0; border-radius: var(--radius); box-shadow: 0 16px 36px rgba(36,51,38,.12); }
+
+    /* gallery */
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .g-card { position: relative; border-radius: 16px; overflow: hidden; background: var(--forest); box-shadow: 0 10px 26px rgba(36,51,38,.11); cursor: zoom-in; margin: 0; }
+    .g-card img { width: 100%; height: 100%; aspect-ratio: 4/3; object-fit: cover; transition: transform .35s ease; }
+    .g-card.crop-left img { object-position: 28% center; }
+    .g-card:hover img { transform: scale(1.04); }
+    .g-card.wide { grid-column: span 2; }
+    .g-card.wide img { aspect-ratio: 16/9; }
+    .g-card figcaption { position: absolute; inset: auto 0 0 0; padding: 1.8rem 1rem .75rem; background: linear-gradient(180deg, transparent 0%, rgba(22,33,24,.88) 100%); color: var(--white); font-size: .88rem; font-weight: 600; line-height: 1.35; pointer-events: none; }
+
+    /* lightbox */
+    .lb { position: fixed; inset: 0; z-index: 100; background: rgba(16,24,18,.93); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 24px; }
+    .lb.open { display: flex; }
+    .lb img { max-width: min(1100px, 94vw); max-height: 84vh; border-radius: 14px; box-shadow: 0 20px 60px rgba(0,0,0,.6); object-fit: contain; }
+    .lb-cap { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); color: var(--white); background: rgba(24,36,26,.88); padding: .5rem 1.15rem; border-radius: 999px; font-size: .92rem; text-align: center; max-width: 90vw; }
+    .lb-close { position: fixed; top: 20px; right: 24px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28); background: rgba(24,36,26,.85); color: var(--white); font-size: 1.6rem; cursor: pointer; display: grid; place-items: center; line-height: 1; }
+
+    /* reviews */
+    .reviews { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+    .review { background: var(--forest-2); border-radius: var(--radius); padding: 1.6rem; border: 1px solid rgba(230,203,144,.16); }
+    .review blockquote { font-family: var(--serif); font-size: 1.35rem; line-height: 1.32; margin-bottom: 1rem; color: var(--white); }
+    .review footer { font-size: .9rem; color: rgba(255,255,255,.74); }
+    .review footer b { color: var(--gold-2); }
+    .score { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 2.4rem; }
+    .score b { font-family: var(--serif); font-size: 3.4rem; color: var(--gold-2); line-height: 1; }
+    .score span { text-align: left; font-size: .95rem; color: rgba(255,255,255,.84); }
+
+    /* offer */
+    .offer { display: grid; grid-template-columns: 1.18fr .82fr; gap: 2rem; align-items: stretch; }
+    .offer-card { background: var(--white); border-radius: 24px; padding: 2.4rem; box-shadow: 0 18px 40px rgba(36,51,38,.11); border: 2px solid var(--gold); position: relative; }
+    .offer-card .ribbon { position: absolute; top: -14px; left: 2.4rem; background: var(--forest); color: var(--gold-2); font-size: .78rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: .35rem .95rem; border-radius: 999px; }
+    .offer-card h3 { font-size: 2rem; margin-bottom: .35rem; color: var(--forest); }
+    .offer-card .sub { color: var(--muted); margin-bottom: 1.4rem; }
+    .checks { list-style: none; display: grid; gap: .65rem; margin-bottom: 1.8rem; }
+    .checks li { display: flex; gap: .65rem; align-items: flex-start; }
+    .checks .icon { color: var(--sage); margin-top: .28rem; }
+    .price-note { background: var(--linen); border-radius: 14px; padding: 1.05rem 1.25rem; margin-bottom: 1.6rem; font-size: .96rem; }
+    .price-note b { color: var(--forest); }
+    .offer-side { background: var(--forest); color: var(--white); border-radius: 24px; padding: 2.2rem; display: flex; flex-direction: column; justify-content: center; }
+    .offer-side h3 { color: var(--white); margin-bottom: .8rem; font-size: 1.75rem; }
+    .offer-side p { color: rgba(255,255,255,.82); margin-bottom: 1.2rem; }
+    .side-list { list-style: none; display: grid; gap: .55rem; margin-bottom: 1.6rem; font-size: .95rem; color: rgba(255,255,255,.9); }
+    .side-list li { display: flex; gap: .55rem; align-items: flex-start; }
+    .side-list .icon { color: var(--gold-2); margin-top: .25rem; }
+
+    /* steps */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; list-style: none; counter-reset: step; margin-bottom: 2.6rem; }
+    .steps li { background: var(--white); border-radius: var(--radius); padding: 1.7rem 1.5rem; position: relative; counter-increment: step; box-shadow: 0 6px 18px rgba(36,51,38,.07); border: 1px solid rgba(36,51,38,.06); }
+    .steps li::before { content: counter(step); display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-2), var(--gold)); color: var(--forest); font-weight: 700; font-size: 1.1rem; margin-bottom: .9rem; }
+    .steps h3 { margin-bottom: .4rem; font-size: 1.3rem; color: var(--forest); }
+    .steps p { color: var(--muted); font-size: .96rem; }
+    .contact-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .ccard { display: flex; flex-direction: column; align-items: center; gap: .3rem; text-align: center; padding: 1.55rem 1rem; border-radius: var(--radius); background: var(--forest); color: var(--white); transition: transform .15s, background .15s; }
+    .ccard:hover { transform: translateY(-3px); background: var(--forest-2); }
+    .ccard .icon { width: 30px; height: 30px; color: var(--gold-2); margin-bottom: .3rem; }
+    .ccard b { font-size: 1.05rem; }
+    .ccard span { font-size: .9rem; opacity: .82; }
+
+    /* contact form */
+    .cf-card { margin-top: 2rem; background: var(--white); border-radius: 22px; padding: 2rem; box-shadow: 0 12px 32px rgba(36,51,38,.09); border: 1px solid rgba(36,51,38,.1); max-width: 780px; margin-inline: auto; }
+    .cf-card h3 { font-size: 1.65rem; margin-bottom: .35rem; color: var(--forest); }
+    .cf-card .cf-lead { color: var(--muted); font-size: .95rem; margin-bottom: 1.4rem; }
+    .cf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+    .cf-field { display: flex; flex-direction: column; gap: .3rem; }
+    .cf-field--full { grid-column: 1 / -1; }
+    .cf-field label { font-size: .85rem; font-weight: 700; color: var(--forest); }
+    .cf-field input, .cf-field select, .cf-field textarea { width: 100%; font-family: var(--sans); font-size: .96rem; color: var(--ink); background: var(--ivory); border: 1.5px solid rgba(36,51,38,.18); border-radius: 10px; padding: .7rem .85rem; transition: border-color .2s, box-shadow .2s, background .2s; }
+    .cf-field input:focus, .cf-field select:focus, .cf-field textarea:focus { outline: none; background: #fff; border-color: var(--sage); box-shadow: 0 0 0 3px rgba(105,127,98,.18); }
+    .cf-field textarea { resize: vertical; min-height: 88px; }
+    .cf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
+    .cf-actions { margin-top: 1.1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+    .cf-note { font-size: .82rem; color: var(--muted); flex: 1; min-width: 200px; }
+    .cf-status { margin-top: 1rem; font-size: .93rem; line-height: 1.5; border-radius: 10px; }
+    .cf-status:empty { display: none; }
+    .cf-status--pending { background: var(--linen); color: var(--forest); padding: .75rem 1rem; }
+    .cf-status--ok { background: #e8f3e8; color: #244a29; border: 1px solid #b8d8ba; padding: .85rem 1rem; }
+    .cf-status--error { background: #fbeae7; color: #7f291c; border: 1px solid #ebbdb5; padding: .85rem 1rem; }
+    .cf-status a { color: inherit; font-weight: 700; text-decoration: underline; }
+    .cf-card .btn[disabled] { opacity: .65; cursor: wait; transform: none; }
+
+    /* faq */
+    .faq { max-width: 790px; margin: 0 auto; display: grid; gap: .8rem; }
+    .faq details { background: var(--white); border-radius: 14px; padding: 1.15rem 1.45rem; box-shadow: 0 4px 12px rgba(36,51,38,.06); border: 1px solid rgba(36,51,38,.06); }
+    .faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 1rem; color: var(--forest); }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--gold); font-size: 1.45rem; line-height: 1; }
+    .faq details[open] summary::after { content: "–"; }
+    .faq details p { margin-top: .75rem; color: var(--muted); }
+
+    /* final cta */
+    .final { text-align: center; background: var(--forest) url("assets/img/foto-06.webp") center/cover; position: relative; color: var(--white); }
+    .final::before { content: ""; position: absolute; inset: 0; background: rgba(25,38,27,.84); }
+    .final .container { position: relative; }
+    .final h2 { color: var(--white); margin-bottom: 1rem; }
+    .final p { max-width: 620px; margin: 0 auto 1.8rem; color: rgba(255,255,255,.9); text-align: center; }
+    .final .hero-cta { justify-content: center; }
+
+    footer.site { background: #19241a; color: rgba(255,255,255,.76); padding: 2.4rem 0 6rem; font-size: .92rem; }
+    footer.site .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+    footer.site a:hover { color: var(--gold-2); }
+
+    /* sticky mobile bar */
+    .mbar { position: fixed; inset: auto 0 0 0; z-index: 60; display: none; gap: .5rem; padding: .6rem .7rem calc(.6rem + env(safe-area-inset-bottom)); background: rgba(25,38,27,.96); border-top: 1px solid rgba(230,203,144,.2); }
+    .mbar a { flex: 1; padding: .8rem .5rem; font-size: .95rem; }
+
+    @media (max-width: 980px) {
+      .timeline { grid-template-columns: repeat(2, 1fr); }
+      .benefits, .reviews { grid-template-columns: 1fr 1fr; }
+      .gallery { grid-template-columns: 1fr 1fr; }
+      .g-card.wide { grid-column: span 2; }
+      .story, .offer, .loc-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      section { padding: 64px 0; }
+      .top-link { display: none; }
+      .top-actions .btn { padding: .5rem .95rem; font-size: .85rem; }
+      .hero-pillars { grid-template-columns: 1fr 1fr 1fr; gap: .5rem; }
+      .pillar { padding: .65rem .6rem; }
+      .pillar b { font-size: 1.3rem; }
+      .pillar span { font-size: .74rem; }
+      .timeline, .benefits, .reviews, .steps, .contact-cards, .gallery, .town-grid, .cf-grid { grid-template-columns: 1fr; }
+      .cf-card { padding: 1.5rem 1.25rem; }
+      .g-card.wide { grid-column: span 1; }
+      .g-card.wide img { aspect-ratio: 4/3; }
+      .offer-card { padding: 2rem 1.4rem; }
+      .offer-card .ribbon { left: 1.4rem; }
+      .mbar { display: flex; }
+      .hero-cta .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+      <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></symbol>
+      <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M5 17a2 2 0 1 0 4 0M15 17a2 2 0 1 0 4 0M3 17v-5l2-5h14l2 5v5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="top">
+    <div class="container">
+      <a class="brand" href="/">Agroturystyka&nbsp;Giławy<small>Chrzciny i&nbsp;Przyjęcia · Warmia</small></a>
+      <div class="top-actions">
+        <a class="top-link" href="#dojazd">Dojazd (30 km)</a>
+        <a class="top-link" href="#galeria">Zdjęcia</a>
+        <a class="top-link" href="tel:+48512720750">+48 512 720 750</a>
+        <a class="btn btn-forest" href="#rezerwacja">Zapytaj o&nbsp;termin</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="start">
+      <div class="container">
+        <div class="hero-inner">
+          <nav class="breadcrumb" aria-label="Ścieżka nawigacji">
+            <a href="/">Agroturystyka Giławy</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Chrzciny i&nbsp;obiad po&nbsp;chrzcie</span>
+          </nav>
+          <span class="badge"><svg class="icon"><use href="#i-heart"/></svg> Kameralne Chrzciny przez cały rok · Giławy, Warmia</span>
+          <h1>Lokal na&nbsp;chrzciny — <em>rodzinny obiad po&nbsp;chrzcie na&nbsp;wyłączność pod&nbsp;Olsztynem</em></h1>
+          <p class="lead">Szukacie spokojnego lokalu, restauracji lub&nbsp;sali na&nbsp;<strong>chrzciny do&nbsp;ok.&nbsp;30 osób</strong> w&nbsp;okolicach Olsztyna, Pasymia, Purdy, Barczewa lub&nbsp;Szczytna? Oddajemy Wam całe siedlisko w&nbsp;Giławach na&nbsp;wyłączność: jasną jadalnię, salon z&nbsp;kominkiem, zadaszony taras, zielony ogród, domowy obiad na&nbsp;chrzciny oraz spokojną przestrzeń dla&nbsp;maluszka.</p>
+
+          <div class="hero-pillars" aria-label="Najważniejsze atuty oferty chrzcin">
+            <div class="pillar"><b>ok. 30</b><span>gości bez&nbsp;ścisku</span></div>
+            <div class="pillar"><b>1 rodzina</b><span>100% na&nbsp;wyłączność</span></div>
+            <div class="pillar"><b>10–25 min</b><span>z&nbsp;całej okolicy (30 km)</span></div>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn-gold btn-lg" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Zapytaj o&nbsp;termin na&nbsp;chrzest</a>
+            <a class="btn btn-ghost btn-lg" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń: 512 720 750</a>
+          </div>
+
+          <ul class="hero-facts">
+            <li><svg class="icon"><use href="#i-utensils"/></svg> domowy obiad z&nbsp;eko gospodarstwa + kącik kawowy</li>
+            <li><svg class="icon"><use href="#i-bed"/></svg> cichy klimatyzowany pokój dla&nbsp;maluszka i&nbsp;opcja noclegu (do&nbsp;14 osób)</li>
+            <li><svg class="icon"><use href="#i-star"/></svg> 9,4/10 na&nbsp;Booking.com</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORIA / DLACZEGO U NAS -->
+    <section id="miejsce">
+      <div class="container story">
+        <div class="story-text">
+          <p class="kicker">Chrzciny w&nbsp;spokoju i&nbsp;rodzinnej atmosferze</p>
+          <h2>Bez&nbsp;tłumu restauracji — ciepłe przyjęcie po&nbsp;chrzcie dopasowane do&nbsp;rytmu dziecka</h2>
+          <p>Pierwsza duża uroczystość maluszka zasługuje na&nbsp;spokój, ciszę i&nbsp;swobodę. W&nbsp;<strong>Agroturystyce Giławy</strong> nie&nbsp;dzielicie lokalu z&nbsp;obcymi gośćmi — w&nbsp;dniu chrztu przyjmujemy <strong>wyłącznie Waszą rodzinę</strong> (do&nbsp;ok.&nbsp;30 osób), oddając Wam do&nbsp;dyspozycji jasną jadalnię, przestronny salon z&nbsp;kominkiem, zadaszony taras oraz zielony ogród pod&nbsp;lasem.</p>
+          <p>Rodzice mogą bez&nbsp;krępacji nakarmić, przewinąć czy&nbsp;uśpić dziecko w&nbsp;cichym, klimatyzowanym pokoju na&nbsp;piętrze albo przejść się z&nbsp;wózkiem po&nbsp;spokojnym ogrodzie. Starsze dzieci mają bezpieczną przestrzeń do&nbsp;zabawy, a&nbsp;dziadkowie i&nbsp;chrzestni wygodne miejsce przy wspólnym stole.</p>
+          <p>Serwujemy <strong>domowy obiad na&nbsp;chrzciny</strong> przygotowany na&nbsp;miejscu ze&nbsp;świeżych składników z&nbsp;naszego ekologicznego gospodarstwa. A&nbsp;jeśli bliscy przyjeżdżają z&nbsp;innego miasta, mogą zostać na&nbsp;noc w&nbsp;trzech klimatyzowanych apartamentach z&nbsp;prywatnymi łazienkami.</p>
+          <div class="story-quote"><strong>Komfort o&nbsp;każdej porze roku:</strong> wiosną i&nbsp;latem otwieramy taras w&nbsp;kwiatach oraz słoneczny ogród z&nbsp;plenerem do&nbsp;rodzinnych zdjęć, a&nbsp;jesienią i&nbsp;zimą zapraszamy do&nbsp;ciepłego salonu z&nbsp;trzaskającym kominkiem.</div>
+        </div>
+        <div class="story-photos">
+          <img class="tall" src="assets/img/foto-05.webp" width="900" height="1600" alt="Dom Agroturystyki Giławy z zadaszonym tarasem i ogrodem — lokal na chrzciny na Warmii" loading="lazy" decoding="async">
+          <img class="sq" src="assets/img/foto-03.webp" width="1920" height="1440" alt="Jasna sala jadalniana ze świecznikami i kącikiem kawowym na rodzinny obiad po chrzcie" loading="lazy" decoding="async">
+          <img class="sq" src="assets/img/foto-02.webp" width="1920" height="1440" alt="Przytulny salon z kominkiem i sofami — spokojna przestrzeń podczas przyjęcia na chrzciny" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRZEBIEG DNIA -->
+    <section class="dark" id="przebieg">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Jak wygląda przyjęcie po&nbsp;chrzcie w&nbsp;Giławach</p>
+          <h2>Spokojny rytm chrzcin — bez&nbsp;pośpiechu i&nbsp;sztywnych godzin</h2>
+          <p>Wszystko dopasowujemy do&nbsp;godziny Mszy Świętej oraz drzemek maluszka.</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="time">01 · Przyjazd</div>
+            <h3>Wygodny parking tuż przy wejściu</h3>
+            <p>Bezpłatny parking na&nbsp;posesji ułatwia wyjęcie wózka i&nbsp;wygodne wejście osobom starszym. Powitanie rodziny w&nbsp;spokoju, bez&nbsp;tłumu.</p>
+          </li>
+          <li>
+            <div class="time">02 · Obiad</div>
+            <h3>Uroczysty, domowy posiłek</h3>
+            <p>Tradycyjny obiad na&nbsp;chrzciny w&nbsp;jasnej jadalni na&nbsp;ok.&nbsp;30 osób: gorąca zupa, domowe mięsa, dodatki oraz propozycje dla&nbsp;dzieci.</p>
+          </li>
+          <li>
+            <div class="time">03 · Kawa i&nbsp;tort</div>
+            <h3>Tort na&nbsp;chrzest, ogród i&nbsp;zdjęcia</h3>
+            <p>Kącik kawowy z&nbsp;ekspresem, stół słodki i&nbsp;chwila na&nbsp;pamiątkowe zdjęcia z&nbsp;rodzicami chrzestnymi na&nbsp;tarasie, w&nbsp;ogrodzie lub&nbsp;przy kominku.</p>
+          </li>
+          <li>
+            <div class="time">04 · Spokój</div>
+            <h3>Bez wypraszania — z&nbsp;opcją noclegu</h3>
+            <p>Możliwość podania zimnej płyty lub&nbsp;ciepłej kolacji. Chrzestni i&nbsp;rodzina z&nbsp;daleka mogą zostać na&nbsp;noc w&nbsp;naszych 3 klimatyzowanych apartamentach.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- KORZYŚCI -->
+    <section class="linen" id="atuty">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Dlaczego rodzice wybierają Giławy</p>
+          <h2>Sala na&nbsp;chrzciny do&nbsp;ok.&nbsp;30 osób — idealna alternatywa dla&nbsp;głośnej restauracji</h2>
+          <p>Łączymy jakość domowej kuchni z&nbsp;prywatnością całego domu i&nbsp;ogrodu.</p>
+        </div>
+        <div class="benefits">
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-users"/></svg></div>
+            <h3>100% na&nbsp;wyłączność</h3>
+            <p>Jedno przyjęcie w&nbsp;dniu — nikt obcy nie&nbsp;wchodzi na&nbsp;salę ani&nbsp;do&nbsp;ogrodu. Pełna prywatność dla&nbsp;Waszej rodziny i&nbsp;dziecka.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-heart"/></svg></div>
+            <h3>Przestrzeń przyjazna maluszkom</h3>
+            <p>Wygodny wjazd z&nbsp;wózkiem, bezpieczny trawnik dla&nbsp;starszych dzieci oraz spokojny, klimatyzowany pokój na&nbsp;karmienie lub&nbsp;drzemkę.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-utensils"/></svg></div>
+            <h3>Domowa kuchnia z&nbsp;eko produktów</h3>
+            <p>Świeże posiłki przygotowywane na&nbsp;miejscu — chwalone przez gości za&nbsp;smak i&nbsp;jakość. Elastyczne menu dopasowane do&nbsp;Waszych potrzeb.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-home"/></svg></div>
+            <h3>Jadalnia, salon z&nbsp;kominkiem i&nbsp;taras</h3>
+            <p>Jasna jadalnia ze&nbsp;wspólnym stołem, salon z&nbsp;sofami i&nbsp;kominkiem na&nbsp;chłodniejsze dni oraz zadaszony taras na&nbsp;ciepłe popołudnia.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-bed"/></svg></div>
+            <h3>Noclegi dla&nbsp;gości z&nbsp;daleka</h3>
+            <p>Trzy niezależne, klimatyzowane apartamenty dwupokojowe z&nbsp;prywatnymi łazienkami (do&nbsp;14 miejsc) — bliscy nie&nbsp;muszą szukać hotelu.</p>
+          </div>
+          <div class="benefit">
+            <div class="ico"><svg class="icon"><use href="#i-car"/></svg></div>
+            <h3>Szybki dojazd w&nbsp;promieniu 30 km</h3>
+            <p>Tylko 10 min z&nbsp;Pasymia, 15–20 min z&nbsp;Purdy i&nbsp;Barczewa, 20–25 min z&nbsp;Olsztyna i&nbsp;Szczytna. Bezpłatny parking bezpośrednio przy domu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOKALIZACJA 30 KM -->
+    <section id="dojazd">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Lokalizacja · Promień 30 km</p>
+          <h2>Chrzciny blisko kościoła — szybki dojazd z&nbsp;Olsztyna, Pasymia, Barczewa, Purdy i&nbsp;Szczytna</h2>
+          <p>Agroturystyka Giławy (Giławy 75, gm.&nbsp;Purda) leży w&nbsp;zielonym sercu Warmii, na&nbsp;styku z&nbsp;Mazurami. Po&nbsp;ceremonii chrztu dotrzecie do&nbsp;nas w&nbsp;kilkanaście minut — bez&nbsp;miejskich korków i&nbsp;szukania miejsc postojowych.</p>
+        </div>
+        <div class="loc-grid">
+          <div>
+            <div class="town-grid">
+              <div class="town">
+                <div><strong>Giławy i&nbsp;okolice</strong><small>Parafia św. Jana Chrzciciela, Nerwik, Gąsiorowo</small></div>
+                <span class="town-time">2–5 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Pasym i&nbsp;gmina Pasym</strong><small>Tylkowo, Leleszki, Rusek Wielki (~10 km)</small></div>
+                <span class="town-time">ok. 10 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Purda i&nbsp;Klebark Wielki</strong><small>Marcinkowo, Prejłowo, Patryki (~14–18 km)</small></div>
+                <span class="town-time">ok. 15 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Barczewo i&nbsp;Wójtowo</strong><small>Cała gmina Barczewo (~15–20 km)</small></div>
+                <span class="town-time">15–20 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Dźwierzuty</strong><small>Sąsiednia gmina mazurska (~19 km)</small></div>
+                <span class="town-time">ok. 20 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Szczytno i&nbsp;okolice</strong><small>Wygodny dojazd przez Pasym (~24 km)</small></div>
+                <span class="town-time">20–25 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Olsztyn</strong><small>Pieczewo, Jaroty, Nagórki, Mazurskie (~22–28 km)</small></div>
+                <span class="town-time">ok. 25 min</span>
+              </div>
+              <div class="town">
+                <div><strong>Biskupiec</strong><small>Dojazd z&nbsp;północnego wschodu (~27 km)</small></div>
+                <span class="town-time">25–30 min</span>
+              </div>
+            </div>
+            <p class="loc-note">📍 Dokładny adres do&nbsp;nawigacji i&nbsp;na&nbsp;zaproszenia na&nbsp;chrzciny: <strong>Giławy 75, 11-030 Giławy (gm.&nbsp;Purda)</strong>. Bezpłatny parking dla&nbsp;wszystkich gości na&nbsp;terenie posesji.</p>
+          </div>
+          <div class="map-box">
+            <iframe
+              title="Mapa dojazdu — Agroturystyka Giławy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=20.620%2C53.630%2C20.960%2C53.820&amp;layer=mapnik&amp;marker=53.7265%2C20.7880"
+              loading="lazy"></iframe>
+            <a class="btn btn-line map-link" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/dir/?api=1&amp;destination=53.72653514861423%2C20.7880292513791">
+              <svg class="icon"><use href="#i-pin"/></svg> Wyznacz trasę do&nbsp;Giław w&nbsp;Google Maps →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="linen" id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Zobaczcie nasz dom i&nbsp;otoczenie</p>
+          <h2>Zdjęcia jadalni, salonu z&nbsp;kominkiem, tarasu i&nbsp;ogrodu na&nbsp;chrzciny</h2>
+          <p>Kliknij wybrane zdjęcie, aby obejrzeć je w&nbsp;powiększeniu.</p>
+        </div>
+        <div class="gallery">
+          <figure class="g-card wide">
+            <img src="assets/img/foto-06.webp" width="1920" height="1440" alt="Dom Agroturystyka Giławy wśród zielonych łąk i lasu — lokal na kameralne chrzciny pod Olsztynem" loading="lazy" decoding="async">
+            <figcaption>Dom w&nbsp;otoczeniu warmińskiej zieleni — cisza i&nbsp;naturalny plener do&nbsp;zdjęć</figcaption>
+          </figure>
+          <figure class="g-card crop-left">
+            <img src="assets/img/foto-05.webp" width="900" height="1600" alt="Zadaszony taras w kwiatach na przyjęcie po chrzcie w Agroturystyce Giławy" loading="lazy" decoding="async">
+            <figcaption>Zadaszony taras w&nbsp;kwiatach — wygodny wypoczynek na&nbsp;świeżym powietrzu</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/foto-03.webp" width="1920" height="1440" alt="Jasna sala jadalniana na chrzciny do 30 osób ze stołami i kącikiem kawowym" loading="lazy" decoding="async">
+            <figcaption>Jasna jadalnia ze&nbsp;świecznikami i&nbsp;kącikiem kawowym na&nbsp;ok.&nbsp;30 osób</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/foto-02.webp" width="1920" height="1440" alt="Salon z wygodnymi sofami i kominkiem podczas rodzinnych chrzcin" loading="lazy" decoding="async">
+            <figcaption>Salon z&nbsp;wygodnymi sofami i&nbsp;kominkiem na&nbsp;chłodniejsze dni</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/foto-04.webp" width="1440" height="1920" alt="Kominek i drewniane schody w Agroturystyce Giławy" loading="lazy" decoding="async">
+            <figcaption>Domowy klimat parteru i&nbsp;kominek opalany drewnem</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/foto-01.webp" width="1920" height="1440" alt="Klimatyzowana sypialnia w apartamencie dla gości przyjezdnych po chrzcie" loading="lazy" decoding="async">
+            <figcaption>3 klimatyzowane apartamenty (do&nbsp;14 miejsc) dla&nbsp;rodziny z&nbsp;daleka</figcaption>
+          </figure>
+          <figure class="g-card">
+            <img src="assets/img/sylwester/lazienka.webp" width="576" height="768" alt="Nowoczesna prywatna łazienka z prysznicem w apartamencie" loading="lazy" decoding="async">
+            <figcaption>Prywatne łazienki w&nbsp;każdym apartamencie</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPINIE -->
+    <section class="dark" id="opinie">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Sprawdzona gościnność i&nbsp;kuchnia</p>
+          <h2>Goście chwalą nasze posiłki, czystość i&nbsp;rodzinną atmosferę</h2>
+        </div>
+        <div class="score">
+          <b>9,4 / 10</b>
+          <span><strong>Ocena na&nbsp;Booking.com</strong><br>20 zweryfikowanych opinii · 10/10 za&nbsp;kuchnię i&nbsp;gospodarzy</span>
+        </div>
+        <div class="reviews">
+          <figure class="review">
+            <blockquote>„Przepyszne śniadanka! Menu dla&nbsp;dzieci! Przepiękna okolica.”</blockquote>
+            <footer><b>Sylwia</b> · rodzina z&nbsp;dziećmi · 10/10</footer>
+          </figure>
+          <figure class="review">
+            <blockquote>„Wszystko ok. Miejsce piękne, gospodarze przemili, super jedzenie.”</blockquote>
+            <footer><b>Maciej</b> · pobyt 4 noce · 10/10</footer>
+          </figure>
+          <figure class="review">
+            <blockquote>„Rewelka, super posiłki, opieka oraz otoczenie.”</blockquote>
+            <footer><b>Aleksander</b> · pobyt 5 nocy · 10/10</footer>
+          </figure>
+          <figure class="review">
+            <blockquote>„Okolica, siedlisko, przemili gospodarze.”</blockquote>
+            <footer><b>Anna</b> · rodzina z&nbsp;małymi dziećmi · 10/10</footer>
+          </figure>
+        </div>
+        <p class="center" style="margin-top:1.6rem;font-size:.85rem;opacity:.68">Autentyczne cytaty z&nbsp;opinii gości opublikowanych w&nbsp;serwisie Booking.com.</p>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="linen" id="oferta">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Oferta chrzcin</p>
+          <h2>Obiad na&nbsp;chrzciny dopasowany do&nbsp;Waszej rodziny</h2>
+          <p>Ustalamy menu i&nbsp;przebieg dnia bezpośrednio z&nbsp;rodzicami — bez&nbsp;sztywnych pakietów.</p>
+        </div>
+        <div class="offer">
+          <div class="offer-card">
+            <span class="ribbon">Chrzciny przez cały rok · Na wyłączność</span>
+            <h3>Kameralne przyjęcie po&nbsp;chrzcie (do&nbsp;ok.&nbsp;30 osób)</h3>
+            <p class="sub">Agroturystyka Giławy · Giławy 75 (gm.&nbsp;Purda) · 10–25 min z&nbsp;Pasymia, Purdy, Barczewa, Szczytna i&nbsp;Olsztyna</p>
+            <ul class="checks">
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Obiekt na&nbsp;wyłączność:</strong> jasna jadalnia, salon z&nbsp;kominkiem, zadaszony taras i&nbsp;ogród tylko dla&nbsp;Was</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Domowy obiad na&nbsp;chrzciny:</strong> zupa, ciepłe danie główne, dodatki, kącik kawowy, miejsce na&nbsp;tort oraz menu dla&nbsp;dzieci</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Naturalne składniki:</strong> gotujemy na&nbsp;miejscu ze&nbsp;świeżych produktów z&nbsp;naszego ekologicznego gospodarstwa</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Wygoda z&nbsp;maluszkiem:</strong> cichy klimatyzowany pokój do&nbsp;karmienia i&nbsp;drzemki, wygodny parking przy drzwiach</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> <strong>Opcja noclegu:</strong> 3 klimatyzowane, dwupokojowe apartamenty z&nbsp;łazienkami (do&nbsp;14 miejsc) dla&nbsp;gości z&nbsp;daleka</li>
+            </ul>
+            <div class="price-note"><b>Wycena indywidualna od&nbsp;osoby</b> — zależy od&nbsp;wybranego menu, liczby dorosłych i&nbsp;dzieci oraz ewentualnych noclegów. Podajcie planowaną datę chrztu — przygotujemy konkretną propozycję.</div>
+            <a class="btn btn-forest btn-lg" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Zapytaj o&nbsp;wolny termin i&nbsp;menu</a>
+          </div>
+          <div class="offer-side">
+            <h3>Porozmawiaj bezpośrednio z&nbsp;gospodarzem</h3>
+            <p>Organizujemy <strong>tylko jedno przyjęcie dziennie</strong>, przez cały rok — zarówno w&nbsp;niedziele, jak i&nbsp;w&nbsp;soboty. Zadzwońcie lub&nbsp;umówcie się na&nbsp;krótką wizytę w&nbsp;Giławach, aby obejrzeć jadalnię i&nbsp;ogród na&nbsp;żywo.</p>
+            <ul class="side-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> Możliwość wcześniejszego obejrzenia siedliska</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Elastyczne menu (także diety i&nbsp;dania dla&nbsp;dzieci)</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Bezpośredni kontakt — bez&nbsp;pośredników</li>
+            </ul>
+            <a class="btn btn-gold" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń: 512 720 750</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REZERWACJA -->
+    <section id="rezerwacja">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Rezerwacja bezpośrednio u&nbsp;właścicieli</p>
+          <h2>Jak zarezerwować lokal na&nbsp;chrzciny?</h2>
+          <p>Wystarczy krótki telefon, SMS albo wypełnienie formularza — szybko potwierdzimy wolną datę.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Podaj termin i&nbsp;liczbę gości</h3>
+            <p>Zadzwoń lub&nbsp;wyślij krótką wiadomość — podaj planowaną datę chrztu, liczbę osób (ok.&nbsp;15–30) oraz czy&nbsp;potrzebne będą noclegi.</p>
+          </li>
+          <li>
+            <h3>Ustalenie menu i&nbsp;oględziny</h3>
+            <p>Zapraszamy na&nbsp;krótkie spotkanie w&nbsp;Giławach. Zobaczycie dom, jadalnię i&nbsp;ogród oraz wspólnie dobierzemy domowe menu.</p>
+          </li>
+          <li>
+            <h3>Rezerwacja daty na&nbsp;wyłączność</h3>
+            <p>Po&nbsp;potwierdzeniu terminu cały parter, taras i&nbsp;ogród w&nbsp;dniu chrztu należą wyłącznie do&nbsp;Waszej rodziny.</p>
+          </li>
+        </ol>
+        <div class="contact-cards">
+          <a class="ccard" href="tel:+48512720750">
+            <svg class="icon"><use href="#i-phone"/></svg>
+            <b>Zadzwoń teraz</b>
+            <span>+48 512 720 750</span>
+          </a>
+          <a class="ccard" href="sms:+48512720750?&amp;body=Dzie%C5%84%20dobry%2C%20chc%C4%99%20zapyta%C4%87%20o%20wolny%20termin%20na%20chrzciny%20w%20Agroturystyce%20Gi%C5%82awy.%20Data%20chrztu%3A%20...%20Liczba%20go%C5%9Bci%3A%20...%20Prosz%C4%99%20o%20informacj%C4%99%20o%20dost%C4%99pno%C5%9Bci%20i%20ofercie.">
+            <svg class="icon"><use href="#i-msg"/></svg>
+            <b>Wyślij SMS</b>
+            <span>otwórz gotową wiadomość</span>
+          </a>
+          <a class="ccard" href="mailto:agroturystyka@gilawy.pl?subject=Zapytanie%20o%20chrzciny%20-%20Agroturystyka%20Gi%C5%82awy&amp;body=Dzie%C5%84%20dobry%2C%0A%0Achc%C4%99%20zapyta%C4%87%20o%20organizacj%C4%99%20przyj%C4%99cia%20po%20chrzcie%20w%20Agroturystyce%20Gi%C5%82awy.%0A%0APlanowana%20data%20chrztu%3A%20%0ALiczba%20go%C5%9Bci%20(w%20tym%20dzieci)%3A%20%0ACzy%20potrzebne%20noclegi%3A%20Tak%20%2F%20Nie%0ATelefon%20kontaktowy%3A%20%0A%0AProsz%C4%99%20o%20informacj%C4%99%20o%20dost%C4%99pno%C5%9Bci%20terminu%20oraz%20propozycj%C4%99%20menu%20i%20wyceny.">
+            <svg class="icon"><use href="#i-mail"/></svg>
+            <b>Napisz e-mail</b>
+            <span>agroturystyka@gilawy.pl</span>
+          </a>
+        </div>
+        <div class="cf-card">
+          <h3>Lub zapytaj o&nbsp;termin chrzcin przez formularz</h3>
+          <p class="cf-lead">Podaj planowaną datę i&nbsp;liczbę gości — oddzwonimy lub&nbsp;odpiszemy z&nbsp;propozycją menu i&nbsp;wyceną.</p>
+          <form class="js-contact-form" data-source="Chrzciny" data-gads-event="chrzciny_kontakt" novalidate>
+            <div class="cf-grid">
+              <div class="cf-field">
+                <label for="chr-name">Imię *</label>
+                <input id="chr-name" type="text" name="name" placeholder="np. Anna" autocomplete="name" required>
+              </div>
+              <div class="cf-field">
+                <label for="chr-phone">Telefon *</label>
+                <input id="chr-phone" type="tel" name="phone" placeholder="np. 600 123 456" autocomplete="tel" required>
+              </div>
+              <div class="cf-field">
+                <label for="chr-email">E-mail (opcjonalnie)</label>
+                <input id="chr-email" type="email" name="email" placeholder="np. anna@email.pl" autocomplete="email">
+              </div>
+              <div class="cf-field">
+                <label for="chr-date">Planowana data chrztu</label>
+                <input id="chr-date" type="text" data-field-label="Data chrztu" placeholder="np. kwiecień 2027">
+              </div>
+              <div class="cf-field">
+                <label for="chr-guests">Orientacyjna liczba gości</label>
+                <input id="chr-guests" type="text" data-field-label="Liczba gości" placeholder="np. 22 (w tym 4 dzieci)">
+              </div>
+              <div class="cf-field">
+                <label for="chr-stay">Czy potrzebne noclegi dla rodziny?</label>
+                <select id="chr-stay" data-field-label="Noclegi">
+                  <option value="Do ustalenia">Jeszcze nie wiem / do ustalenia</option>
+                  <option value="Tak">Tak, przydadzą się noclegi</option>
+                  <option value="Nie">Nie, samo przyjęcie</option>
+                </select>
+              </div>
+              <div class="cf-field cf-field--full">
+                <label for="chr-msg">Dodatkowe pytania (np. menu, godzina Mszy, oględziny)</label>
+                <textarea id="chr-msg" name="message" rows="3" placeholder="Napisz krótko, co jest dla Was ważne..."></textarea>
+              </div>
+            </div>
+            <div class="cf-hp" aria-hidden="true">
+              <label for="chr-website">Strona WWW</label>
+              <input id="chr-website" type="text" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="cf-actions">
+              <button type="submit" class="btn btn-gold">Sprawdź dostępność terminu</button>
+              <span class="cf-note">Dane wykorzystujemy wyłącznie do&nbsp;odpowiedzi na&nbsp;Twoje zapytanie.</span>
+            </div>
+            <div class="cf-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="linen" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Najczęstsze pytania rodziców</p>
+          <h2>Pytania o&nbsp;organizację chrzcin i&nbsp;obiadu po&nbsp;chrzcie w&nbsp;Giławach</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Ile osób pomieści lokal na&nbsp;chrzciny w&nbsp;Agroturystyce Giławy?</summary>
+            <p>Komfortowo organizujemy kameralne przyjęcia po&nbsp;chrzcie <strong>do&nbsp;ok.&nbsp;30 osób</strong>. Na&nbsp;czas uroczystości aranżujemy całą przestrzeń parteru (jasną jadalnię i&nbsp;salon z&nbsp;kominkiem) tak, aby było wygodnie bez&nbsp;ścisku — również dla&nbsp;gości z&nbsp;wózkiem dziecięcym.</p>
+          </details>
+          <details>
+            <summary>Czy podczas chrzcin mamy salę i&nbsp;dom na&nbsp;wyłączność?</summary>
+            <p>Tak — organizujemy <strong>tylko jedno przyjęcie dziennie</strong>. Cała jadalnia, salon z&nbsp;kominkiem, zadaszony taras i&nbsp;ogród należą wyłącznie do&nbsp;Waszej rodziny, bez&nbsp;hałasu obcych gości z&nbsp;innych imprez.</p>
+          </details>
+          <details>
+            <summary>Czy jest spokojne miejsce do&nbsp;nakarmienia, przewinięcia lub&nbsp;uśpienia dziecka?</summary>
+            <p>Oczywiście! To&nbsp;jedna z&nbsp;największych zalet kameralnych chrzcin u&nbsp;nas — w&nbsp;każdej chwili rodzice mogą wyjść z&nbsp;maluszkiem do&nbsp;cichego, klimatyzowanego pokoju na&nbsp;piętrze lub&nbsp;na&nbsp;spokojny spacer z&nbsp;wózkiem po&nbsp;ogrodzie.</p>
+          </details>
+          <details>
+            <summary>Jak wygląda domowy obiad na&nbsp;chrzciny i&nbsp;czy możemy ustalić własne menu?</summary>
+            <p>Menu ustalamy indywidualnie z&nbsp;rodzicami. Przygotowujemy tradycyjny, domowy obiad z&nbsp;ekologicznych produktów z&nbsp;naszego gospodarstwa (zupa, drugie danie, dodatki, kącik kawowy, zimna płyta lub&nbsp;ciepła kolacja) oraz lekkie propozycje dla&nbsp;starszych dzieci i&nbsp;osób na&nbsp;diecie.</p>
+          </details>
+          <details>
+            <summary>Czy możemy przywieźć własny tort na&nbsp;chrzest i&nbsp;dekoracje stołu?</summary>
+            <p>Tak — bez&nbsp;problemu przechowamy w&nbsp;chłodzie Wasz tort na&nbsp;chrzciny oraz domowe ciasta, a&nbsp;także pomożemy w&nbsp;ustawieniu subtelnych dekoracji stołu w&nbsp;wybranej kolorystyce.</p>
+          </details>
+          <details>
+            <summary>Czy organizujecie chrzciny przez cały rok — również jesienią i&nbsp;zimą?</summary>
+            <p>Tak! Przyjęcia po&nbsp;chrzcie odbywają się u&nbsp;nas przez cały rok. Wiosną i&nbsp;latem goście korzystają z&nbsp;zadaszonego tarasu i&nbsp;ogrodu, a&nbsp;w&nbsp;chłodniejsze miesiące dodatkowy klimat tworzy ciepły salon z&nbsp;kominkiem opalanym drewnem.</p>
+          </details>
+          <details>
+            <summary>Czy rodzice chrzestni i&nbsp;rodzina z&nbsp;daleka mogą zostać na&nbsp;noc?</summary>
+            <p>Tak! Na&nbsp;piętrze mamy 3 niezależne, klimatyzowane apartamenty dwupokojowe z&nbsp;prywatnymi łazienkami (łącznie do&nbsp;14 miejsc noclegowych), a&nbsp;kolejnego ranka możemy podać domowe śniadanie.</p>
+          </details>
+          <details>
+            <summary>Jak daleko jest do&nbsp;Giław z&nbsp;Olsztyna, Pasymia, Barczewa i&nbsp;Szczytna?</summary>
+            <p>Giławy 75 (gm.&nbsp;Purda) leżą ok.&nbsp;10 minut jazdy z&nbsp;Pasymia, 15 minut z&nbsp;Purdy i&nbsp;Klebarka Wielkiego, 15–20 minut z&nbsp;Barczewa, 20 minut z&nbsp;Dźwierzut, 20–25 minut ze&nbsp;Szczytna i&nbsp;ok.&nbsp;25 minut z&nbsp;Olsztyna. Bezpłatny parking czeka tuż przy wejściu do&nbsp;domu.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final" id="final">
+      <div class="container">
+        <p class="kicker">Kameralne chrzciny na&nbsp;Warmii</p>
+        <h2>Sprawdź, czy&nbsp;Wasza data na&nbsp;chrzest jest wolna</h2>
+        <p>Zadzwoń lub&nbsp;napisz krótki SMS. Chętnie opowiemy o&nbsp;menu, wolnych terminach i&nbsp;zaprosimy do&nbsp;Giław na&nbsp;obejrzenie domu oraz ogrodu.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold btn-lg" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń: 512 720 750</a>
+          <a class="btn btn-ghost btn-lg" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Wyślij zapytanie</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="container">
+      <div>© Agroturystyka&nbsp;Giławy · Giławy 75, 11-030 Giławy (gm.&nbsp;Purda, Warmia)</div>
+      <div><a href="/">Strona główna</a> · <a href="komunia.html">Komunie</a> · <a href="stypy.html">Stypy i&nbsp;konsolacje</a> · <a href="sylwester.html">Sylwester</a> · <a href="tel:+48512720750">+48 512 720 750</a></div>
+    </div>
+  </footer>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+    <button class="lb-close" id="lb-close" aria-label="Zamknij podgląd">×</button>
+    <img id="lb-img" src="" alt="">
+    <div class="lb-cap" id="lb-cap"></div>
+  </div>
+
+  <nav class="mbar" aria-label="Szybki kontakt">
+    <a class="btn btn-ghost" href="tel:+48512720750"><svg class="icon"><use href="#i-phone"/></svg> Zadzwoń</a>
+    <a class="btn btn-gold" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Zapytaj o&nbsp;termin</a>
+  </nav>
+
+  <!-- GoatCounter analytics -->
+  <script data-goatcounter="https://gilawy.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+
+  <script>
+    (function () {
+      function phCapture(eventName, props) {
+        if (window.posthog && typeof window.posthog.capture === 'function') {
+          window.posthog.capture(eventName, props || {});
+        }
+      }
+
+      document.querySelectorAll('a[href^="tel:"], a[href^="sms:"], a[href^="mailto:"]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          var method = a.getAttribute('href').split(':')[0];
+          if (typeof gtag === 'function') {
+            gtag('event', 'conversion', { 'send_to': 'AW-17350584286/WjOwCJOV_b8cEN7Ps9FA' });
+            gtag('event', 'chrzciny_kontakt', { method: method });
+          }
+          phCapture('chrzciny_kontakt', {
+            method: method,
+            href: a.getAttribute('href'),
+            label: (a.textContent || '').trim()
+          });
+        });
+      });
+
+      document.querySelectorAll('.map-link').forEach(function (a) {
+        a.addEventListener('click', function () {
+          phCapture('klik_mapa_trasa', { strona: 'chrzciny', href: a.getAttribute('href') });
+        });
+      });
+
+      var lb = document.getElementById('lb');
+      var lbImg = document.getElementById('lb-img');
+      var lbCap = document.getElementById('lb-cap');
+      var lbClose = document.getElementById('lb-close');
+      function closeLb() {
+        if (!lb) return;
+        lb.classList.remove('open');
+        lbImg.src = '';
+      }
+      document.querySelectorAll('.g-card, .story-photos img').forEach(function (item) {
+        item.addEventListener('click', function () {
+          var img = item.tagName === 'IMG' ? item : item.querySelector('img');
+          var cap = item.tagName === 'FIGURE' && item.querySelector('figcaption')
+            ? item.querySelector('figcaption').textContent.trim()
+            : (img ? img.alt : '');
+          if (img && lb) {
+            lbImg.src = img.getAttribute('src');
+            lbImg.alt = img.alt || '';
+            lbCap.textContent = cap || '';
+            lb.classList.add('open');
+            phCapture('klik_galeria_chrzciny', { src: img.getAttribute('src'), alt: cap });
+          }
+        });
+      });
+      if (lbClose) lbClose.addEventListener('click', closeLb);
+      if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          phCapture('klik_nawigacja', {
+            cel: a.getAttribute('href'),
+            label: (a.textContent || '').trim()
+          });
+        });
+      });
+
+      document.querySelectorAll('.faq details').forEach(function (det) {
+        det.addEventListener('toggle', function () {
+          if (det.open) {
+            var q = det.querySelector('summary') ? det.querySelector('summary').textContent.trim() : '';
+            phCapture('klik_faq', { pytanie: q });
+          }
+        });
+      });
+    })();
+  </script>
+  <script defer src="assets/js/contact-form.js"></script>
+</body>
+</html>
