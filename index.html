@@ -48,7 +48,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Agroturystyka Giławy — Noclegi i wypoczynek na Warmii</title>
-  <meta name="description" content="Agroturystyka Giławy — wypoczynek w Giławach na Warmii. Trzy nowoczesne, klimatyzowane apartamenty dla 14 osób na ekologicznym gospodarstwie. Jeziora, las i cisza.">
+  <meta name="description" content="Agroturystyka Giławy — noclegi na Warmii. 3 klimatyzowane apartamenty (do 14 osób) na ekologicznym gospodarstwie. Plaże nad jeziorami, las, trasy rowerowe.">
   <meta name="keywords" content="Agroturystyka Giławy, nocleg Warmia, Giławy noclegi, agroturystyka Warmia i Mazury, apartamenty Giławy, klimatyzowane apartamenty Warmia, wypoczynek nad jeziorem">
   <meta name="author" content="Agroturystyka Giławy">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -63,6 +63,9 @@
   <meta property="og:image:alt" content="Agroturystyka Giławy — dom w otoczeniu warmińskich łąk i lasu">
   <meta property="og:locale" content="pl_PL">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agroturystyka Giławy — Noclegi i wypoczynek na Warmii">
+  <meta name="twitter:description" content="Trzy klimatyzowane apartamenty dla 14 osób na ekologicznym gospodarstwie w Giławach na Warmii. Jeziora, las i cisza.">
+  <meta name="twitter:image" content="https://gilawy.pl/assets/img/foto-06.webp">
 
   <link rel="canonical" href="https://gilawy.pl/">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
@@ -147,11 +150,20 @@
       <nav class="nav" id="nav">
         <a href="#o-nas">O nas</a>
         <a href="#noclegi">Noclegi</a>
+        <a href="atrakcje.html">Plaże i atrakcje</a>
         <a href="#galeria">Galeria</a>
         <a href="#cennik">Cennik</a>
-        <a href="komunia.html">Komunie</a>
-        <a href="chrzciny.html">Chrzciny</a>
-        <a href="stypy.html">Stypy</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            Imprezy <span class="nav-dropdown-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="komunia.html" role="menuitem">Komunie (do 30 os.)</a>
+            <a href="chrzciny.html" role="menuitem">Chrzciny i obiad po chrzcie</a>
+            <a href="stypy.html" role="menuitem">Stypy i konsolacje</a>
+            <a href="sylwester.html" role="menuitem">Sylwester (cały dom)</a>
+          </div>
+        </div>
         <a href="#kontakt" class="nav-cta">Kontakt</a>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false">
@@ -249,112 +261,21 @@
         <div class="amen"><span class="amen-ico">🔥</span><h3>Ognisko i grill</h3><p>Wieczory na świeżym powietrzu.</p></div>
       </div>
 
-      <div class="places-head">
-        <p class="kicker">Mapy dojazdowe</p>
-        <h3>Najbliższe plaże i miejsca</h3>
-        <p class="section-sub">Kliknij „Wyznacz trasę", a telefon poprowadzi Cię prosto z gospodarstwa.</p>
-      </div>
-      <div class="places">
-        <article class="place-card">
-          <div class="place-media">
-            <iframe title="Mapa — plaża Harcerska"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=20.7501%2C53.7255%2C20.7701%2C53.7375&amp;layer=mapnik&amp;marker=53.731507%2C20.760133"
-              loading="lazy"></iframe>
-            <span class="place-dist">≈ 2 km</span>
+      <div class="attractions-cta">
+        <div>
+          <p class="kicker">Mapy dojazdowe i szlaki · 2–4 km od gospodarstwa</p>
+          <h3>Plaże nad jeziorami, bunkier z 1937 r. i trasy rowerowe</h3>
+          <p>Wszystkie mapki dojazdu przenieśliśmy na osobną zakładkę, żebyś mógł wygodnie zaplanować kąpiel nad j.&nbsp;Serwent lub j.&nbsp;Gąsiorowskim, spacer do schronu Pozycji Olsztynieckiej i wycieczkę rowerową szlakiem Graszk prosto spod bramy.</p>
+          <div class="attractions-cta-chips">
+            <a href="atrakcje.html#plaze">🏖️ Plaża „Harcerska” (2 km) i „Pompa” (3 km)</a>
+            <a href="atrakcje.html#bunkier">🌲 Bunkier (4 km)</a>
+            <a href="atrakcje.html#rowery">🚴 3 szlaki rowerowe + CyclOSM</a>
           </div>
-          <div class="place-body">
-            <h3>Plaża „Harcerska”</h3>
-            <p>Spokojne zejście do wody nad jeziorem Serwent, idealne na kąpiel i odpoczynek.
-              <span class="place-tip">🚗 Dojazd: ostatnie 150 m trzymaj się lewej strony.</span>
-            </p>
-            <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
-               href="https://www.google.com/maps/dir/?api=1&amp;destination=53.731507,20.760133">Wyznacz trasę →</a>
-          </div>
-        </article>
-
-        <article class="place-card">
-          <div class="place-media">
-            <iframe title="Mapa — plaża Pompa"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=20.8119%2C53.7080%2C20.8319%2C53.7200&amp;layer=mapnik&amp;marker=53.713956%2C20.821942"
-              loading="lazy"></iframe>
-            <span class="place-dist">≈ 3 km</span>
-          </div>
-          <div class="place-body">
-            <h3>Plaża „Pompa”</h3>
-            <p>Przyjemne miejsce nad jeziorem Gąsiorowskim — kąpiel, słońce i odpoczynek.
-              <span class="place-tip">🚗 Dojazd: po zjeździe z asfaltu skręć w prawo, następnie w lewo.</span>
-            </p>
-            <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
-               href="https://www.google.com/maps/dir/?api=1&amp;destination=53.713956,20.821942">Wyznacz trasę →</a>
-          </div>
-        </article>
-
-        <article class="place-card">
-          <div class="place-media">
-            <iframe title="Mapa — bunkier, schron bierny piechoty"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=20.7426%2C53.6917%2C20.7626%2C53.7037&amp;layer=mapnik&amp;marker=53.6976509%2C20.752569"
-              loading="lazy"></iframe>
-            <span class="place-dist">≈ 4 km</span>
-          </div>
-          <div class="place-body">
-            <h3>Bunkier — schron piechoty</h3>
-            <p>Żelbetowy schron bierny piechoty z lat 1937–1939, jeden z ok. 120 obiektów niemieckiej Pozycji Olsztynieckiej — terenowa ciekawostka dla miłośników historii.
-              <span class="place-tip">🌲 Ukryty w terenie — wygodne obuwie mile widziane.</span>
-            </p>
-            <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
-               href="https://www.google.com/maps/dir/?api=1&amp;destination=53.6976509,20.752569">Wyznacz trasę →</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="places-head">
-        <p class="kicker">Na dwóch kółkach</p>
-        <h3>Trasy rowerowe</h3>
-        <p class="section-sub">Oznakowany szlak prowadzi tuż obok naszego gospodarstwa — wsiadasz na rower i jedziesz. Mapa pokazuje leśne drogi i kolorowe szlaki, których nie zobaczysz w Google.</p>
-      </div>
-      <div class="bike-map">
-        <iframe title="Mapa rowerowa okolic Giław (CyclOSM)"
-          src="https://www.openstreetmap.org/export/embed.html?bbox=20.6600%2C53.6300%2C20.9200%2C53.7900&amp;layer=cyclosm&amp;marker=53.7265%2C20.7880"
-          loading="lazy"></iframe>
-      </div>
-      <a class="bike-maplink" href="https://www.cyclosm.org/#map=13/53.7265/20.7880/cyclosm" target="_blank" rel="noopener">Otwórz pełną mapę rowerową →</a>
-
-      <div class="places">
-        <article class="place-card route-card">
-          <div class="route-band route-green"><span class="route-ico">🚴</span> Szlak Graszk · zielony · ~25 km</div>
-          <div class="place-body">
-            <h3>Szlak Graszk</h3>
-            <p>Lokalny szlak prowadzący tuż obok naszego gospodarstwa — pętla przez okoliczne wsie, pola i lasy Warmii. Nasza trasa „od progu”.
-              <span class="place-tip">📏 ~25 km · ⏱ ok. 2,5 h · średni</span>
-            </p>
-            <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
-               href="https://cycling.waymarkedtrails.org/#route?id=8314990">Pokaż trasę na mapie →</a>
-          </div>
-        </article>
-
-        <article class="place-card route-card">
-          <div class="route-band route-blue"><span class="route-ico">🚴</span> Szlak Pasymskie Bunkry · niebieski · ~24 km</div>
-          <div class="place-body">
-            <h3>Pasymskie Bunkry</h3>
-            <p>Szlak śladami dawnych umocnień — rowerową wycieczkę połączysz ze zwiedzaniem schronów, jak nasz pobliski bunkier.
-              <span class="place-tip">📏 ~24 km · ⏱ ok. 2,5 h · średni</span>
-            </p>
-            <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
-               href="https://cycling.waymarkedtrails.org/#route?id=8300332">Pokaż trasę na mapie →</a>
-          </div>
-        </article>
-
-        <article class="place-card route-card">
-          <div class="route-band route-red"><span class="route-ico">🚴</span> Szlak Kalwa · czerwony · ~21 km</div>
-          <div class="place-body">
-            <h3>Szlak Kalwa</h3>
-            <p>Trasa w stronę malowniczego jeziora Kalwa pod Pasymiem — woda, lasy i warmińskie widoki. Dla ambitnych rowerzystów.
-              <span class="place-tip">📏 ~21 km · ⏱ ok. 2 h · średni</span>
-            </p>
-            <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
-               href="https://cycling.waymarkedtrails.org/#route?id=8309936">Pokaż trasę na mapie →</a>
-          </div>
-        </article>
+        </div>
+        <div class="attractions-cta-action">
+          <a href="atrakcje.html" class="btn btn-primary">Zobacz plaże, mapy i trasy →</a>
+          <span class="attractions-cta-note">Gotowe linki do nawigacji Google Maps</span>
+        </div>
       </div>
     </div>
   </section>
@@ -575,10 +496,16 @@
         </div>
       </div>
       <div class="contact-map-wrap">
-        <iframe
-          title="Mapa — Giławy"
-          src="https://www.openstreetmap.org/export/embed.html?bbox=20.743%2C53.705%2C20.833%2C53.748&amp;layer=mapnik&amp;marker=53.7265%2C20.7880"
-          class="map-frame" loading="lazy"></iframe>
+        <div class="contact-map-frame map-interactive">
+          <iframe
+            title="Mapa dojazdu — Agroturystyka Giławy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=20.743%2C53.705%2C20.833%2C53.748&amp;layer=mapnik&amp;marker=53.7265%2C20.7880"
+            class="map-frame" loading="lazy"></iframe>
+          <button type="button" class="map-overlay" aria-label="Aktywuj mapę dojazdu do Giław">
+            <span>🗺️ Kliknij, aby przesuwać mapę</span>
+          </button>
+          <button type="button" class="map-lock" aria-label="Zablokuj mapę">✕ Zablokuj mapę</button>
+        </div>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=53.72653514861423%2C20.7880292513791" target="_blank" rel="noopener">Otwórz w Google Maps →</a>
       </div>
     </div>
@@ -594,6 +521,7 @@
       <div class="footer-links">
         <a href="#o-nas">O nas</a>
         <a href="#noclegi">Noclegi</a>
+        <a href="atrakcje.html">Plaże i atrakcje</a>
         <a href="#galeria">Galeria</a>
         <a href="#cennik">Cennik</a>
         <a href="komunia.html">Przyjęcia komunijne</a>

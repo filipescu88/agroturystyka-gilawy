@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17350584286"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17350584286');
+  </script>
+
+  <!-- PostHog -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_viyBh6a5u47PLYNjKdWkm2vDEg25r6kVnGtECacyVh4t', {
+      api_host: 'https://eu.i.posthog.com',
+      person_profiles: 'identified_only',
+      autocapture: true,
+      capture_pageview: true,
+      capture_pageleave: true,
+      enable_heatmaps: true,
+      capture_dead_clicks: true,
+      loaded: function (ph) {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var gclid = params.get('gclid') || params.get('gbraid') || params.get('wbraid');
+          var utmSource = params.get('utm_source');
+          var sessionProps = {};
+          if (gclid) {
+            sessionProps.from_google_ads = true;
+            sessionProps.gclid = gclid;
+          } else if (utmSource && /google|adwords|gads/i.test(utmSource)) {
+            sessionProps.from_google_ads = true;
+          }
+          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+            if (params.get(k)) sessionProps[k] = params.get(k);
+          });
+          if (Object.keys(sessionProps).length > 0) {
+            ph.register_for_session(sessionProps);
+          }
+        } catch (e) {}
+      }
+    });
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plaże, jeziora i atrakcje w Giławach — mapy i trasy | Warmia</title>
+  <meta name="description" content="Najbliższe plaże w Giławach (j. Serwent, j. Gąsiorowskie), bunkier z 1937 r. i 3 szlaki rowerowe z mapami dojazdu. Sprawdź atrakcje w okolicy na Warmii.">
+  <meta name="keywords" content="Giławy plaże, Giławy atrakcje, jezioro Serwent plaża Harcerska, jezioro Gąsiorowskie plaża Pompa, trasy rowerowe Giławy, szlak Graszk, bunkier Giławy Pozycja Olsztyniecka, co robić w Giławach Warmia">
+  <meta name="author" content="Agroturystyka Giławy">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:site_name" content="Agroturystyka Giławy">
+  <meta property="og:title" content="Plaże, jeziora i atrakcje w Giławach — mapy i trasy | Warmia">
+  <meta property="og:description" content="Mapy dojazdu na najbliższe plaże nad jeziorami Serwent i Gąsiorowskim, schron Pozycji Olsztynieckiej (1937–1939) oraz 3 oznakowane szlaki rowerowe z Giław.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gilawy.pl/atrakcje.html">
+  <meta property="og:image" content="https://gilawy.pl/assets/img/foto-06.webp">
+  <meta property="og:image:alt" content="Giławy na Warmii — okolica, łąki, lasy i baza wypadowa nad jeziora">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Plaże, jeziora i atrakcje w Giławach — mapy i trasy | Warmia">
+  <meta name="twitter:description" content="Najbliższe plaże w Giławach (j. Serwent, j. Gąsiorowskie), bunkier z 1937 r. i 3 szlaki rowerowe z mapami dojazdu na Warmii.">
+  <meta name="twitter:image" content="https://gilawy.pl/assets/img/foto-06.webp">
+
+  <link rel="canonical" href="https://gilawy.pl/atrakcje.html">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#f7f1e7">
+  <link rel="preload" as="image" href="assets/img/foto-06.webp" fetchpriority="high">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Nunito+Sans:wght@300;400;600;700&display=swap"
+        media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Nunito+Sans:wght@300;400;600;700&display=swap">
+  </noscript>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Schema.org: przewodnik po okolicy, lista atrakcji, okruszki i FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://gilawy.pl/atrakcje.html#webpage",
+        "url": "https://gilawy.pl/atrakcje.html",
+        "name": "Plaże, jeziora i atrakcje w Giławach — mapy i trasy | Warmia",
+        "description": "Najbliższe plaże w Giławach (j. Serwent, j. Gąsiorowskie), bunkier Pozycji Olsztynieckiej z lat 1937–1939 i 3 oznakowane szlaki rowerowe z mapami dojazdu.",
+        "inLanguage": "pl-PL",
+        "isPartOf": { "@id": "https://gilawy.pl/#website" },
+        "about": { "@id": "https://gilawy.pl/#venue" },
+        "breadcrumb": { "@id": "https://gilawy.pl/atrakcje.html#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://gilawy.pl/atrakcje.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Agroturystyka Giławy",
+            "item": "https://gilawy.pl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Plaże i atrakcje",
+            "item": "https://gilawy.pl/atrakcje.html"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Plaże, miejsca historyczne i szlaki rowerowe w okolicach Giław",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "TouristAttraction",
+              "name": "Plaża „Harcerska” nad jeziorem Serwent",
+              "description": "Spokojne zejście do wody nad jeziorem Serwent, ok. 2 km od Agroturystyki Giławy. Ostatnie 150 m dojazdu należy trzymać się lewej strony.",
+              "isAccessibleForFree": true,
+              "geo": { "@type": "GeoCoordinates", "latitude": 53.731507, "longitude": 20.760133 },
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=53.731507,20.760133"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "TouristAttraction",
+              "name": "Plaża „Pompa” nad jeziorem Gąsiorowskim",
+              "description": "Kameralne miejsce do kąpieli i odpoczynku nad jeziorem Gąsiorowskim, ok. 3 km od Agroturystyki Giławy. Po zjeździe z asfaltu należy skręcić w prawo, a następnie w lewo.",
+              "isAccessibleForFree": true,
+              "geo": { "@type": "GeoCoordinates", "latitude": 53.713956, "longitude": 20.821942 },
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=53.713956,20.821942"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "LandmarksOrHistoricalBuildings",
+              "name": "Bunkier — schron bierny piechoty (Pozycja Olsztyniecka, 1937–1939)",
+              "description": "Żelbetowy schron bierny piechoty z lat 1937–1939, jeden z ok. 120 obiektów niemieckiej Pozycji Olsztynieckiej, położony ok. 4 km od Giław.",
+              "isAccessibleForFree": true,
+              "geo": { "@type": "GeoCoordinates", "latitude": 53.6976509, "longitude": 20.752569 },
+              "hasMap": "https://www.google.com/maps/dir/?api=1&destination=53.6976509,20.752569"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "TouristAttraction",
+              "name": "Szlak rowerowy Graszk (zielony, ~25 km)",
+              "description": "Lokalny oznakowany szlak rowerowy biegnący tuż obok Agroturystyki Giławy — pętla przez okoliczne wsie, pola i lasy Warmii (ok. 2,5 h).",
+              "isAccessibleForFree": true,
+              "url": "https://cycling.waymarkedtrails.org/#route?id=8314990"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "TouristAttraction",
+              "name": "Szlak rowerowy Pasymskie Bunkry (niebieski, ~24 km)",
+              "description": "Oznakowana trasa rowerowa śladami dawnych umocnień Pozycji Olsztynieckiej w okolicach Giław i Pasymia (ok. 2,5 h).",
+              "isAccessibleForFree": true,
+              "url": "https://cycling.waymarkedtrails.org/#route?id=8300332"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "TouristAttraction",
+              "name": "Szlak rowerowy Kalwa (czerwony, ~21 km)",
+              "description": "Oznakowana trasa rowerowa z okolic Giław w stronę malowniczego jeziora Kalwa pod Pasymiem — woda, lasy i warmińskie widoki (ok. 2 h).",
+              "isAccessibleForFree": true,
+              "url": "https://cycling.waymarkedtrails.org/#route?id=8309936"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Jakie plaże i jeziora są najbliżej Giław?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Najbliżej Agroturystyki Giławy znajdują się dwie spokojne plaże: Plaża „Harcerska” nad jeziorem Serwent (ok. 2 km) oraz Plaża „Pompa” nad jeziorem Gąsiorowskim (ok. 3 km). W odległości ok. 10 minut jazdy samochodem leży także duże jezioro Kalwa w Pasymiu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Jak najprościej trafić na plażę „Harcerska” i plażę „Pompa”?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Najwygodniej kliknąć przycisk „Wyznacz trasę” pod wybraną mapą — nawigacja Google Maps poprowadzi prosto pod wskazane współrzędne. Jadąc na Plażę „Harcerska” nad jeziorem Serwent, ostatnie 150 m trzymaj się lewej strony. Na Plażę „Pompa” nad jeziorem Gąsiorowskim po zjeździe z asfaltu skręć w prawo, a następnie w lewo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy w Giławach są oznakowane trasy rowerowe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tak — zielony Szlak Graszk (~25 km) prowadzi tuż obok naszego gospodarstwa, więc można wsiąść na rower prosto z podwórka. W pobliżu przebiegają również niebieski szlak Pasymskie Bunkry (~24 km) oraz czerwony Szlak Kalwa (~21 km). Wszystkie szlaki i leśne drogi widać na zamieszczonej mapie CyclOSM."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Co to za bunkier w okolicach Giław i jak się przygotować?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ok. 4 km od gospodarstwa znajduje się żelbetowy schron bierny piechoty z lat 1937–1939 — jeden z ok. 120 zachowanych obiektów dawnej niemieckiej Pozycji Olsztynieckiej. Ponieważ schron jest ukryty w terenie leśnym, warto zabrać wygodne buty trekkingowe lub sportowe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Gdzie warto pojechać na krótką wycieczkę z Giław?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Giławy leżą w gminie Purda na pograniczu Warmii i Mazur, co czyni je świetną bazą wypadową. W 10 minut dojedziesz do Pasymia i nad jezioro Kalwa, w 15 minut do Purdy, w 15–20 minut do Barczewa, w 20–25 minut do Szczytna, a w ok. 25 minut do Olsztyna."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Czy można połączyć zwiedzanie okolicy z noclegiem w Giławach?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oczywiście — w Agroturystyce Giławy (Giławy 75) oferujemy 3 klimatyzowane, dwupokojowe apartamenty (dwa 5-osobowe po 400 zł/noc oraz jeden 4-osobowy za 360 zł/noc) lub cały dom na wyłączność do 14 osób. Na miejscu czeka bezpłatny parking, Wi-Fi, miejsce na ognisko oraz opcjonalne domowe posiłki."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== NAGŁÓWEK / NAWIGACJA ===== -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="/" class="brand">
+        <span class="brand-mark">🌾</span>
+        <span class="brand-text">Agroturystyka&nbsp;Giławy<small>Warmia · Noclegi</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="/#o-nas">O nas</a>
+        <a href="/#noclegi">Noclegi</a>
+        <a href="atrakcje.html" class="is-active" aria-current="page">Plaże i atrakcje</a>
+        <a href="/#galeria">Galeria</a>
+        <a href="/#cennik">Cennik</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            Imprezy <span class="nav-dropdown-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="komunia.html" role="menuitem">Komunie (do 30 os.)</a>
+            <a href="chrzciny.html" role="menuitem">Chrzciny i obiad po chrzcie</a>
+            <a href="stypy.html" role="menuitem">Stypy i konsolacje</a>
+            <a href="sylwester.html" role="menuitem">Sylwester (cały dom)</a>
+          </div>
+        </div>
+        <a href="/#kontakt" class="nav-cta">Kontakt</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO PODSTRONY ===== -->
+    <section class="page-hero">
+      <div class="hero-overlay"></div>
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Ścieżka nawigacji">
+          <a href="/">Agroturystyka Giławy</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Plaże i atrakcje</span>
+        </nav>
+        <p class="hero-kicker">Giławy · gm. Purda · Warmia</p>
+        <h1>Plaże, jeziora i atrakcje w&nbsp;Giławach</h1>
+        <p class="page-hero-lead">Zebraliśmy w jednym miejscu sprawdzone mapy dojazdu na najbliższe plaże nad jeziorami Serwent i Gąsiorowskim, leśny bunkier Pozycji Olsztynieckiej oraz oznakowane szlaki rowerowe startujące tuż obok gospodarstwa.</p>
+        <div class="jump-pills" aria-label="Przejdź do sekcji">
+          <a href="#plaze">🏖️ Plaże i jeziora</a>
+          <a href="#bunkier">🌲 Bunkier (1937 r.)</a>
+          <a href="#rowery">🚴 Trasy rowerowe</a>
+          <a href="#okolica">🧭 Okolica</a>
+          <a href="#faq">❓ FAQ</a>
+        </div>
+        <p class="map-scroll-note">💡 Mapy nie blokują przewijania strony — kliknij dowolną mapę, aby ją przesuwać lub przybliżać.</p>
+      </div>
+    </section>
+
+    <!-- ===== PLAŻE I CIEKAWE MIEJSCA ===== -->
+    <section class="section" id="plaze">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Mapy dojazdowe · 2–4 km od gospodarstwa</p>
+          <h2>Najbliższe plaże i miejsca warte odwiedzenia</h2>
+          <p class="section-sub">Kliknij „Wyznacz trasę”, a nawigacja w telefonie poprowadzi Cię prosto z Giław pod samo wejście.</p>
+        </div>
+
+        <div class="places">
+          <article class="place-card" id="plaza-harcerska">
+            <div class="place-media map-interactive">
+              <iframe title="Mapa — plaża Harcerska nad jeziorem Serwent"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=20.7501%2C53.7255%2C20.7701%2C53.7375&amp;layer=mapnik&amp;marker=53.731507%2C20.760133"
+                loading="lazy"></iframe>
+              <button type="button" class="map-overlay" aria-label="Aktywuj mapę: Plaża Harcerska">
+                <span>🗺️ Kliknij, aby przesuwać mapę</span>
+              </button>
+              <button type="button" class="map-lock" aria-label="Zablokuj mapę">✕ Zablokuj mapę</button>
+              <span class="place-dist">≈ 2 km</span>
+            </div>
+            <div class="place-body">
+              <h3>Plaża „Harcerska” — j.&nbsp;Serwent</h3>
+              <p>Spokojne zejście do wody nad czystym jeziorem Serwent, idealne na letnią kąpiel, poranny spacer i odpoczynek z dala od miejskiego tłoku.
+                <span class="place-tip">🚗 Dojazd: ostatnie 150 m trzymaj się lewej strony.</span>
+              </p>
+              <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
+                 href="https://www.google.com/maps/dir/?api=1&amp;destination=53.731507,20.760133">Wyznacz trasę →</a>
+            </div>
+          </article>
+
+          <article class="place-card" id="plaza-pompa">
+            <div class="place-media map-interactive">
+              <iframe title="Mapa — plaża Pompa nad jeziorem Gąsiorowskim"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=20.8119%2C53.7080%2C20.8319%2C53.7200&amp;layer=mapnik&amp;marker=53.713956%2C20.821942"
+                loading="lazy"></iframe>
+              <button type="button" class="map-overlay" aria-label="Aktywuj mapę: Plaża Pompa">
+                <span>🗺️ Kliknij, aby przesuwać mapę</span>
+              </button>
+              <button type="button" class="map-lock" aria-label="Zablokuj mapę">✕ Zablokuj mapę</button>
+              <span class="place-dist">≈ 3 km</span>
+            </div>
+            <div class="place-body">
+              <h3>Plaża „Pompa” — j.&nbsp;Gąsiorowskie</h3>
+              <p>Przyjemne, kameralne miejsce nad jeziorem Gąsiorowskim — kąpiel, słońce i spokojny wypoczynek nad wodą w otoczeniu warmińskiej przyrody.
+                <span class="place-tip">🚗 Dojazd: po zjeździe z asfaltu skręć w prawo, następnie w lewo.</span>
+              </p>
+              <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
+                 href="https://www.google.com/maps/dir/?api=1&amp;destination=53.713956,20.821942">Wyznacz trasę →</a>
+            </div>
+          </article>
+
+          <article class="place-card" id="bunkier">
+            <div class="place-media map-interactive">
+              <iframe title="Mapa — bunkier, schron bierny piechoty (Pozycja Olsztyniecka)"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=20.7426%2C53.6917%2C20.7626%2C53.7037&amp;layer=mapnik&amp;marker=53.6976509%2C20.752569"
+                loading="lazy"></iframe>
+              <button type="button" class="map-overlay" aria-label="Aktywuj mapę: Bunkier — schron piechoty">
+                <span>🗺️ Kliknij, aby przesuwać mapę</span>
+              </button>
+              <button type="button" class="map-lock" aria-label="Zablokuj mapę">✕ Zablokuj mapę</button>
+              <span class="place-dist">≈ 4 km</span>
+            </div>
+            <div class="place-body">
+              <h3>Bunkier — schron piechoty</h3>
+              <p>Żelbetowy schron bierny piechoty z lat 1937–1939, jeden z ok. 120 obiektów niemieckiej Pozycji Olsztynieckiej — terenowa ciekawostka dla miłośników historii.
+                <span class="place-tip">🌲 Ukryty w terenie — wygodne obuwie mile widziane.</span>
+              </p>
+              <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
+                 href="https://www.google.com/maps/dir/?api=1&amp;destination=53.6976509,20.752569">Wyznacz trasę →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRASY ROWEROWE ===== -->
+    <section class="section section-alt" id="rowery">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Na dwóch kółkach · mapa CyclOSM</p>
+          <h2>Trasy rowerowe z&nbsp;Giław</h2>
+          <p class="section-sub">Oznakowany szlak prowadzi tuż obok naszego gospodarstwa — wsiadasz na rower i jedziesz. Mapa CyclOSM pokazuje leśne drogi i kolorowe szlaki, których nie zobaczysz w zwykłych mapach Google.</p>
+        </div>
+
+        <div class="bike-map map-interactive">
+          <iframe title="Mapa rowerowa okolic Giław (CyclOSM)"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=20.6600%2C53.6300%2C20.9200%2C53.7900&amp;layer=cyclosm&amp;marker=53.7265%2C20.7880"
+            loading="lazy"></iframe>
+          <button type="button" class="map-overlay" aria-label="Aktywuj mapę rowerową CyclOSM">
+            <span>🗺️ Kliknij, aby przeglądać mapę rowerową</span>
+          </button>
+          <button type="button" class="map-lock" aria-label="Zablokuj mapę rowerową">✕ Zablokuj mapę</button>
+        </div>
+        <a class="bike-maplink" href="https://www.cyclosm.org/#map=13/53.7265/20.7880/cyclosm" target="_blank" rel="noopener">Otwórz pełną mapę rowerową w nowym oknie →</a>
+
+        <div class="places">
+          <article class="place-card route-card">
+            <div class="route-band route-green"><span class="route-ico">🚴</span> Szlak Graszk · zielony · ~25 km</div>
+            <div class="place-body">
+              <h3>Szlak Graszk</h3>
+              <p>Lokalny szlak prowadzący tuż obok naszego gospodarstwa — pętla przez okoliczne wsie, pola i lasy Warmii. Nasza trasa „od progu”.
+                <span class="place-tip">📏 ~25 km · ⏱ ok. 2,5 h · średni</span>
+              </p>
+              <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
+                 href="https://cycling.waymarkedtrails.org/#route?id=8314990">Pokaż trasę na mapie →</a>
+            </div>
+          </article>
+
+          <article class="place-card route-card">
+            <div class="route-band route-blue"><span class="route-ico">🚴</span> Szlak Pasymskie Bunkry · niebieski · ~24 km</div>
+            <div class="place-body">
+              <h3>Pasymskie Bunkry</h3>
+              <p>Szlak śladami dawnych umocnień Pozycji Olsztynieckiej — rowerową wycieczkę połączysz ze zwiedzaniem schronów, jak nasz pobliski bunkier.
+                <span class="place-tip">📏 ~24 km · ⏱ ok. 2,5 h · średni</span>
+              </p>
+              <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
+                 href="https://cycling.waymarkedtrails.org/#route?id=8300332">Pokaż trasę na mapie →</a>
+            </div>
+          </article>
+
+          <article class="place-card route-card">
+            <div class="route-band route-red"><span class="route-ico">🚴</span> Szlak Kalwa · czerwony · ~21 km</div>
+            <div class="place-body">
+              <h3>Szlak Kalwa</h3>
+              <p>Trasa w stronę malowniczego jeziora Kalwa pod Pasymiem — woda, lasy i warmińskie widoki. Świetna pętla dla aktywnych rowerzystów.
+                <span class="place-tip">📏 ~21 km · ⏱ ok. 2 h · średni</span>
+              </p>
+              <a class="btn btn-primary btn-block" target="_blank" rel="noopener"
+                 href="https://cycling.waymarkedtrails.org/#route?id=8309936">Pokaż trasę na mapie →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CO JESZCZE ROBIĆ W OKOLICY ===== -->
+    <section class="section" id="okolica">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Warmia przez cały rok</p>
+          <h2>Aktywności na miejscu i w&nbsp;najbliższej okolicy</h2>
+          <p class="section-sub">W Giławach nie trzeba daleko jechać, żeby poczuć las, wodę i spokój warmińskiej wsi.</p>
+        </div>
+
+        <div class="amen-grid">
+          <div class="amen"><span class="amen-ico">🚶</span><h3>Spacery i lasy</h3><p>Łąki, ścieżki leśne i grzybobranie jesienią prosto za bramą gospodarstwa.</p></div>
+          <div class="amen"><span class="amen-ico">🏊</span><h3>Kąpiele w jeziorach</h3><p>Jeziora Serwent, Gąsiorowskie i pobliska Kalwa w zasięgu kilku minut.</p></div>
+          <div class="amen"><span class="amen-ico">🎣</span><h3>Wędkarstwo</h3><p>Spokojne warmińskie łowiska dla miłośników porannego wędkowania.</p></div>
+          <div class="amen"><span class="amen-ico">🐴</span><h3>Jazda konna</h3><p>Możliwa w pobliskich stajniach w okolicy Giław i gminy Purda.</p></div>
+          <div class="amen"><span class="amen-ico">🎾</span><h3>Tenis ziemny</h3><p>Korty tenisowe dostępne w niedalekiej okolicy na aktywne popołudnie.</p></div>
+          <div class="amen"><span class="amen-ico">🔥</span><h3>Ognisko i grill</h3><p>Wieczory pod gwiazdami na terenie naszego ekologicznego gospodarstwa.</p></div>
+        </div>
+
+        <div class="nearby-head">
+          <p class="kicker">Baza wypadowa · pogranicze Warmii i Mazur</p>
+          <h3>W zasięgu krótkiej wycieczki samochodem</h3>
+          <p class="section-sub">Z Giław szybko dotrzesz zarówno nad mazurskie jeziora, jak i na warmińską starówkę.</p>
+        </div>
+
+        <div class="nearby-grid">
+          <article class="nearby-card">
+            <div class="nearby-top">
+              <h3>Pasym i jezioro Kalwa</h3>
+              <span class="nearby-time">≈ 10 min</span>
+            </div>
+            <p>Urokliwe mazurskie miasteczko nad dużym jeziorem Kalwa — plaże, spacery brzegiem wody i połączenie z czerwonym szlakiem rowerowym.</p>
+          </article>
+          <article class="nearby-card">
+            <div class="nearby-top">
+              <h3>Purda i lasy Purdzkie</h3>
+              <span class="nearby-time">≈ 15 min</span>
+            </div>
+            <p>Rozległe kompleksy leśne gminy Purda — cisza, szlaki piesze, jesienne grzybobranie i warmiński krajobraz z dala od głównych tras.</p>
+          </article>
+          <article class="nearby-card">
+            <div class="nearby-top">
+              <h3>Barczewo</h3>
+              <span class="nearby-time">15–20 min</span>
+            </div>
+            <p>Historyczne miasteczko na Warmii z kameralnym rynkiem, rzeką Pisą Warmińską i zabytkową architekturą.</p>
+          </article>
+          <article class="nearby-card">
+            <div class="nearby-top">
+              <h3>Szczytno</h3>
+              <span class="nearby-time">20–25 min</span>
+            </div>
+            <p>Jeziora Domowe Duże i Małe, ruiny zamku krzyżackiego oraz wygodny kierunek na wycieczkę w głąb Mazur.</p>
+          </article>
+          <article class="nearby-card">
+            <div class="nearby-top">
+              <h3>Olsztyn</h3>
+              <span class="nearby-time">≈ 25 min</span>
+            </div>
+            <p>Stolica Warmii ze Starym Miastem, zamkiem kapituły warmińskiej, planetarium i rozbudowaną infrastrukturą nad jeziorem Ukiel.</p>
+          </article>
+          <article class="nearby-card">
+            <div class="nearby-top">
+              <h3>Giławy i okolice</h3>
+              <span class="nearby-time">2–5 min</span>
+            </div>
+            <p>Spokojna warmińska wieś w otoczeniu pól, jezior i lasów — idealna, gdy najlepiej odpoczywa Ci się bez wsiadania w samochód.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Praktyczne informacje</p>
+          <h2>Najczęstsze pytania o&nbsp;plaże i&nbsp;atrakcje w&nbsp;Giławach</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Jakie plaże i jeziora są najbliżej Giław?</summary>
+            <p>Najbliżej Agroturystyki Giławy znajdują się dwie spokojne plaże: <strong>Plaża „Harcerska” nad jeziorem Serwent</strong> (ok. 2 km) oraz <strong>Plaża „Pompa” nad jeziorem Gąsiorowskim</strong> (ok. 3 km). W odległości ok. 10 minut jazdy samochodem leży także duże jezioro Kalwa w Pasymiu.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Jak najprościej trafić na plażę „Harcerska” i plażę „Pompa”?</summary>
+            <p>Najwygodniej kliknąć przycisk „Wyznacz trasę” pod wybraną mapą — nawigacja Google Maps poprowadzi prosto pod wskazane współrzędne. Jadąc na Plażę „Harcerska” nad jeziorem Serwent, ostatnie 150 m trzymaj się lewej strony. Na Plażę „Pompa” nad jeziorem Gąsiorowskim po zjeździe z asfaltu skręć w prawo, a następnie w lewo.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Czy w Giławach są oznakowane trasy rowerowe?</summary>
+            <p>Tak — zielony <strong>Szlak Graszk (~25 km)</strong> prowadzi tuż obok naszego gospodarstwa, więc można wsiąść na rower prosto z podwórka. W pobliżu przebiegają również niebieski szlak <strong>Pasymskie Bunkry (~24 km)</strong> oraz czerwony <strong>Szlak Kalwa (~21 km)</strong>. Wszystkie szlaki i leśne drogi widać na zamieszczonej wyżej mapie CyclOSM.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Co to za bunkier w okolicach Giław i jak się przygotować?</summary>
+            <p>Ok. 4 km od gospodarstwa znajduje się żelbetowy schron bierny piechoty z lat 1937–1939 — jeden z ok. 120 zachowanych obiektów dawnej niemieckiej <strong>Pozycji Olsztynieckiej</strong>. Ponieważ schron jest ukryty w terenie leśnym, warto zabrać wygodne buty trekkingowe lub sportowe.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Gdzie warto pojechać na krótką wycieczkę z Giław?</summary>
+            <p>Giławy leżą w gminie Purda na pograniczu Warmii i Mazur, co czyni je świetną bazą wypadową. W 10 minut dojedziesz do Pasymia i nad jezioro Kalwa, w 15 minut do Purdy, w 15–20 minut do Barczewa, w 20–25 minut do Szczytna, a w ok. 25 minut do Olsztyna.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Czy można połączyć zwiedzanie okolicy z noclegiem w Giławach?</summary>
+            <p>Oczywiście — w <a href="/">Agroturystyce Giławy</a> (Giławy 75) oferujemy 3 klimatyzowane, dwupokojowe apartamenty (dwa 5-osobowe po 400 zł/noc oraz jeden 4-osobowy za 360 zł/noc) lub cały dom na wyłączność do 14 osób. Na miejscu czeka bezpłatny parking, Wi-Fi, miejsce na ognisko oraz opcjonalne domowe posiłki.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOCLEGI CTA ===== -->
+    <section class="section section-contact" id="noclegi-cta">
+      <div class="container stay-cta">
+        <div>
+          <p class="kicker">Nocleg w samym środku tej okolicy</p>
+          <h2>Zatrzymaj się w&nbsp;Agroturystyce Giławy</h2>
+          <p>Po dniu nad jeziorem Serwent lub na warmińskich szlakach rowerowych wróć do spokojnego, ekologicznego siedliska. Trzy klimatyzowane apartamenty (do 14 osób), salon z kominkiem, bezpłatny parking i ocena <strong>9,4/10</strong> na Booking.com.</p>
+          <ul class="contact-list">
+            <li><span>📍</span> <div><strong>Adres</strong><br>Giławy 75, 11-030 Giławy (gm. Purda, Warmia)</div></li>
+            <li><span>📞</span> <div><strong>Telefon</strong><br><a href="tel:+48512720750">+48 512 720 750</a></div></li>
+          </ul>
+        </div>
+        <div class="stay-cta-box">
+          <p class="stay-cta-meta">Apartament 4-os. od <strong>360 zł/noc</strong> · Apartament 5-os. od <strong>400 zł/noc</strong> · pobyt min. 2 noce lub cały dom na wyłączność.</p>
+          <a href="/#cennik" class="btn btn-primary btn-block">Zobacz apartamenty i cennik →</a>
+          <a href="tel:+48512720750" class="btn btn-ghost btn-block">📞 Zadzwoń: 512 720 750</a>
+          <a href="https://www.booking.com/hotel/pl/agroturystyka-gilawy.pl.html" class="btn btn-ghost btn-block js-book-booking" target="_blank" rel="noopener">Zarezerwuj na Booking.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== STOPKA ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <p class="brand-text footer-brand">Agroturystyka Giławy<small>Warmia · Noclegi</small></p>
+        <p class="footer-note">Ekologiczne gospodarstwo na Warmii. Wypoczynek blisko natury.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/#o-nas">O nas</a>
+        <a href="/#noclegi">Noclegi</a>
+        <a href="atrakcje.html">Plaże i atrakcje</a>
+        <a href="/#galeria">Galeria</a>
+        <a href="/#cennik">Cennik</a>
+        <a href="komunia.html">Przyjęcia komunijne</a>
+        <a href="chrzciny.html">Chrzciny i obiad po chrzcie</a>
+        <a href="stypy.html">Stypy i konsolacje</a>
+        <a href="sylwester.html">Sylwester na Warmii</a>
+        <a href="/#kontakt">Kontakt</a>
+      </div>
+      <div class="footer-contact">
+        <a href="tel:+48512720750">📞 +48 512 720 750</a>
+        <a href="mailto:agroturystyka@gilawy.pl">✉️ agroturystyka@gilawy.pl</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Agroturystyka Giławy</span>
+      <a href="#top">Do góry ↑</a>
+    </div>
+  </footer>
+
+  <a href="tel:+48512720750" class="fab-call" aria-label="Zadzwoń">📞</a>
+
+  <script defer src="assets/js/main.js"></script>
+
+  <!-- GoatCounter analytics -->
+  <script data-goatcounter="https://gilawy.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+
+  <!-- Google Ads + PostHog tracking -->
+  <script>
+    function gilawyTrackConversion(sendTo) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', { 'send_to': sendTo });
+      }
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      function phCapture(eventName, props) {
+        if (window.posthog && typeof window.posthog.capture === 'function') {
+          window.posthog.capture(eventName, props || {});
+        }
+      }
+      document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          gilawyTrackConversion('AW-17350584286/WjOwCJOV_b8cEN7Ps9FA');
+          phCapture('klik_telefon', {
+            strona: 'atrakcje',
+            href: link.getAttribute('href'),
+            label: (link.textContent || '').trim()
+          });
+        });
+      });
+      document.querySelectorAll('a[href^="mailto:"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          gilawyTrackConversion('AW-17350584286/WjOwCJOV_b8cEN7Ps9FA');
+          phCapture('klik_email', {
+            strona: 'atrakcje',
+            href: link.getAttribute('href'),
+            label: (link.textContent || '').trim()
+          });
+        });
+      });
+      document.querySelectorAll('.js-book-booking').forEach(function (link) {
+        link.addEventListener('click', function () {
+          gilawyTrackConversion('AW-17350584286/6HXTCPCo_r8cEN7Ps9FA');
+          phCapture('klik_booking', {
+            strona: 'atrakcje',
+            href: link.getAttribute('href'),
+            label: (link.textContent || '').trim()
+          });
+        });
+      });
+      document.querySelectorAll('.place-card a[href^="http"], .bike-maplink').forEach(function (link) {
+        link.addEventListener('click', function () {
+          var card = link.closest('.place-card');
+          var title = card && card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : (link.textContent || '').trim();
+          phCapture('klik_mapa_trasa', {
+            strona: 'atrakcje',
+            miejsce: title,
+            href: link.getAttribute('href')
+          });
+        });
+      });
+      document.querySelectorAll('.faq-item').forEach(function (det) {
+        det.addEventListener('toggle', function () {
+          if (det.open) {
+            var q = det.querySelector('summary') ? det.querySelector('summary').textContent.trim() : '';
+            phCapture('klik_faq', { strona: 'atrakcje', pytanie: q });
+          }
+        });
+      });
+      document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          phCapture('klik_nawigacja', {
+            strona: 'atrakcje',
+            cel: link.getAttribute('href'),
+            label: (link.textContent || '').trim()
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>
