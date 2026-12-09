@@ -13,3 +13,8 @@ desktop.ini
 # Tymczasowe
 *.log
 *.tmp
+
+# Wewnętrzne pliki robocze / instrukcje agentów i źródło prawdy SEO
+# (WAŻNE: nie usuwać — repo jest publikowane bezpośrednio na GitHub Pages pod gilawy.pl!)
+AGENTS.md
+seo/

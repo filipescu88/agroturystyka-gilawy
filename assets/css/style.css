@@ -511,6 +511,7 @@ h3 { font-size: 1.5rem; }
 .special-card h3 { font-size: 1.65rem; }
 .special-card p { color: var(--muted); font-size: .97rem; }
 .special-card .btn { margin-top: auto; }
+.special-card--wide { grid-column: 1 / -1; border: 2px solid rgba(105,127,98,.42); }
 
 /* ---------- CONTACT ---------- */
 .section-contact { background: var(--olive); color: #f4efe6; }
