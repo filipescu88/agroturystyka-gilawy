@@ -10,62 +10,32 @@
     gtag('config', 'AW-17350584286');
   </script>
 
-  <!-- PostHog -->
-  <script>
-    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-    posthog.init('phc_viyBh6a5u47PLYNjKdWkm2vDEg25r6kVnGtECacyVh4t', {
-      api_host: 'https://eu.i.posthog.com',
-      person_profiles: 'identified_only',
-      autocapture: true,
-      capture_pageview: true,
-      capture_pageleave: true,
-      enable_heatmaps: true,
-      capture_dead_clicks: true,
-      loaded: function (ph) {
-        try {
-          var params = new URLSearchParams(window.location.search);
-          var gclid = params.get('gclid') || params.get('gbraid') || params.get('wbraid');
-          var utmSource = params.get('utm_source');
-          var sessionProps = {};
-          if (gclid) {
-            sessionProps.from_google_ads = true;
-            sessionProps.gclid = gclid;
-          } else if (utmSource && /google|adwords|gads/i.test(utmSource)) {
-            sessionProps.from_google_ads = true;
-          }
-          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
-            if (params.get(k)) sessionProps[k] = params.get(k);
-          });
-          if (Object.keys(sessionProps).length > 0) {
-            ph.register_for_session(sessionProps);
-          }
-        } catch (e) {}
-      }
-    });
-  </script>
+  <!-- Umami Analytics (bez cookies) -->
+  <script defer src="https://warsztatcyfrowy.pl/u/script.js" data-website-id="b4838023-2fea-4980-a570-d75c85b1d879" data-host-url="https://warsztatcyfrowy.pl/u" data-domains="gilawy.pl"></script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sala na komunię — Olsztyn, Pasym, Barczewo, Szczytno | Giławy</title>
-  <meta name="description" content="Kameralne przyjęcie komunijne do 30 osób na wyłączność w Giławach (10–25 min z Olsztyna, Pasymia, Purdy, Barczewa i Szczytna). Sala, taras, ogród i noclegi.">
+  <title>Komunia pod Olsztynem — Sala na komunię do 30 osób | Giławy</title>
+  <meta name="description" content="Komunia pod Olsztynem (25 min) do 30 osób na wyłączność. Sala na komunię, taras, ogród, domowe menu i noclegi w Giławach (Olsztyn, Pasym, Barczewo, Szczytno).">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:site_name" content="Agroturystyka Giławy">
-  <meta property="og:title" content="Sala na komunię pod Olsztynem (do 30 osób) na wyłączność | Agroturystyka Giławy">
-  <meta property="og:description" content="Kameralne przyjęcie komunijne na wyłączność: jasna sala, zadaszony taras, zielony ogród, domowa kuchnia i noclegi. 10–25 min z Pasymia, Purdy, Barczewa, Szczytna i Olsztyna.">
+  <meta property="og:title" content="Komunia pod Olsztynem — Sala na komunię do 30 osób na wyłączność | Giławy">
+  <meta property="og:description" content="Kameralne przyjęcie komunijne na wyłączność 25 min od Olsztyna: jasna sala, zadaszony taras, zielony ogród, domowa kuchnia i noclegi dla gości.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gilawy.pl/komunia.html">
   <meta property="og:image" content="https://gilawy.pl/assets/img/foto-06.webp">
-  <meta property="og:image:alt" content="Agroturystyka Giławy — dom i ogród na kameralne przyjęcie komunijne w okolicach Olsztyna">
+  <meta property="og:image:alt" content="Agroturystyka Giławy — sala, dom i ogród na komunię pod Olsztynem">
   <meta property="og:locale" content="pl_PL">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sala na komunię — Olsztyn, Pasym, Barczewo, Szczytno | Giławy">
-  <meta name="twitter:description" content="Kameralne przyjęcie komunijne do 30 osób na wyłączność. Domowa kuchnia, ogród, zadaszony taras i opcja noclegu dla rodziny.">
+  <meta name="twitter:title" content="Komunia pod Olsztynem — Sala na komunię do 30 osób | Giławy">
+  <meta name="twitter:description" content="Komunia pod Olsztynem (25 min) do 30 osób na wyłączność. Sala, domowa kuchnia, ogród, zadaszony taras i opcja noclegu dla rodziny.">
   <meta name="twitter:image" content="https://gilawy.pl/assets/img/foto-06.webp">
   <link rel="canonical" href="https://gilawy.pl/komunia.html">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#243326">
-  <link rel="preload" as="image" href="assets/img/foto-06.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/foto-06-mobile.webp" media="(max-width: 768px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/foto-06.webp" media="(min-width: 769px)" fetchpriority="high">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -475,6 +445,10 @@
       .g-card.wide { grid-column: span 2; }
       .story, .offer, .loc-grid { grid-template-columns: 1fr; }
     }
+    @media (max-width: 768px) {
+      .hero { background-image: url("assets/img/foto-06-mobile.webp"); }
+      .final { background-image: url("assets/img/foto-06-mobile.webp"); }
+    }
     @media (max-width: 680px) {
       section { padding: 64px 0; }
       .top-link { display: none; }
@@ -537,9 +511,9 @@
             <span aria-hidden="true">/</span>
             <span aria-current="page">Przyjęcia komunijne</span>
           </nav>
-          <span class="badge"><svg class="icon"><use href="#i-sun"/></svg> Przyjęcia Komunijne 2027 / 2028 · Giławy, Warmia</span>
-          <h1>Kameralne przyjęcie komunijne — <em>sala i&nbsp;ogród na&nbsp;wyłączność pod&nbsp;Olsztynem</em></h1>
-          <p class="lead">Szukacie spokojnego lokalu lub&nbsp;agroturystyki na&nbsp;<strong>Pierwszą Komunię Świętą do&nbsp;ok.&nbsp;30 osób</strong> w&nbsp;okolicach Olsztyna, Pasymia, Purdy, Barczewa lub&nbsp;Szczytna? Zamiast zatłoczonej sali z&nbsp;kilkoma przyjęciami naraz wybierzcie nasze siedlisko w&nbsp;Giławach — przestronną, jasną część jadalnianą bez&nbsp;ścisku, zadaszony taras, zielony ogród i&nbsp;domową kuchnię na&nbsp;wyłączność.</p>
+          <span class="badge"><svg class="icon"><use href="#i-sun"/></svg> Komunia 2027 / 2028 · 25 min od Olsztyna · Giławy</span>
+          <h1>Komunia pod&nbsp;Olsztynem — <em>sala i&nbsp;ogród na&nbsp;wyłączność</em></h1>
+          <p class="lead">Planujecie <strong>komunię w&nbsp;Olsztynie lub&nbsp;okolicach</strong> i&nbsp;szukacie spokojnej sali na&nbsp;przyjęcie komunijne <strong>do&nbsp;ok.&nbsp;30 osób</strong> (z&nbsp;szybkim dojazdem z&nbsp;Olsztyna, Pasymia, Purdy, Barczewa i&nbsp;Szczytna)? Zamiast zatłoczonej restauracji z&nbsp;kilkoma przyjęciami naraz wybierzcie nasze siedlisko w&nbsp;Giławach (ok.&nbsp;25 min z&nbsp;Olsztyna) — przestronną, jasną salę jadalnianą bez&nbsp;ścisku, zadaszony taras, zielony ogród i&nbsp;domową kuchnię wyłącznie dla&nbsp;Waszej rodziny.</p>
 
           <div class="hero-pillars" aria-label="Najważniejsze atuty oferty komunijnej">
             <div class="pillar"><b>ok. 30</b><span>gości w&nbsp;komforcie</span></div>
@@ -661,12 +635,16 @@
       <div class="container">
         <div class="section-head">
           <p class="kicker">Lokalizacja · Promień 30 km</p>
-          <h2>Sala na&nbsp;komunię blisko kościoła — dojazd z&nbsp;Olsztyna, Pasymia, Barczewa, Purdy i&nbsp;Szczytna</h2>
-          <p>Agroturystyka Giławy (Giławy 75, gm.&nbsp;Purda) leży w&nbsp;zielonym sercu Warmii, na&nbsp;styku z&nbsp;Mazurami. Po&nbsp;Mszy Świętej goście dojadą do&nbsp;nas w&nbsp;kilkanaście minut — bez&nbsp;miejskich korków i&nbsp;szukania parkingu.</p>
+          <h2>Sala na&nbsp;komunię pod&nbsp;Olsztynem — szybki dojazd z&nbsp;Olsztyna, Pasymia, Barczewa, Purdy i&nbsp;Szczytna</h2>
+          <p>Agroturystyka Giławy (Giławy 75, gm.&nbsp;Purda) leży zaledwie <strong>25 minut jazdy z&nbsp;Olsztyna</strong>, w&nbsp;zielonym sercu Warmii na&nbsp;styku z&nbsp;Mazurami. Po&nbsp;Mszy Świętej goście dojadą do&nbsp;nas w&nbsp;kilkanaście minut — bez&nbsp;miejskich korków i&nbsp;szukania parkingu.</p>
         </div>
         <div class="loc-grid">
           <div>
             <div class="town-grid">
+              <div class="town">
+                <div><strong>Olsztyn</strong><small>Pieczewo, Jaroty, Nagórki, Mazurskie (~22–28 km)</small></div>
+                <span class="town-time">ok. 25 min</span>
+              </div>
               <div class="town">
                 <div><strong>Giławy i&nbsp;okolice</strong><small>Parafia św. Jana Chrzciciela, Nerwik, Gąsiorowo</small></div>
                 <span class="town-time">2–5 min</span>
@@ -684,16 +662,12 @@
                 <span class="town-time">15–20 min</span>
               </div>
               <div class="town">
-                <div><strong>Dźwierzuty</strong><small>Sąsiednia gmina mazurska (~19 km)</small></div>
-                <span class="town-time">ok. 20 min</span>
-              </div>
-              <div class="town">
                 <div><strong>Szczytno i&nbsp;okolice</strong><small>Wygodny dojazd przez Pasym (~24 km)</small></div>
                 <span class="town-time">20–25 min</span>
               </div>
               <div class="town">
-                <div><strong>Olsztyn</strong><small>Pieczewo, Jaroty, Nagórki, Mazurskie (~22–28 km)</small></div>
-                <span class="town-time">ok. 25 min</span>
+                <div><strong>Dźwierzuty</strong><small>Sąsiednia gmina mazurska (~19 km)</small></div>
+                <span class="town-time">ok. 20 min</span>
               </div>
               <div class="town">
                 <div><strong>Biskupiec</strong><small>Dojazd z&nbsp;północnego wschodu (~27 km)</small></div>
@@ -914,7 +888,7 @@
             </div>
             <div class="cf-actions">
               <button type="submit" class="btn btn-gold">Sprawdź dostępność terminu</button>
-              <span class="cf-note">Dane wykorzystujemy wyłącznie do&nbsp;odpowiedzi na&nbsp;Twoje zapytanie.</span>
+              <span class="cf-note">Dane wykorzystujemy wyłącznie do&nbsp;odpowiedzi na&nbsp;Twoje zapytanie (<a href="polityka-prywatnosci.html" style="text-decoration:underline;color:var(--forest)">Polityka prywatności</a>).</span>
             </div>
             <div class="cf-status" role="status" aria-live="polite"></div>
           </form>
@@ -983,7 +957,7 @@
   <footer class="site">
     <div class="container">
       <div>© Agroturystyka&nbsp;Giławy · Giławy 75, 11-030 Giławy (gm.&nbsp;Purda, Warmia)</div>
-      <div><a href="/">Strona główna</a> · <a href="atrakcje.html">Plaże i&nbsp;atrakcje</a> · <a href="majowka.html">Majówka 2027</a> · <a href="chrzciny.html">Chrzciny</a> · <a href="stypy.html">Stypy i&nbsp;konsolacje</a> · <a href="sylwester.html">Sylwester</a> · <a href="tel:+48512720750">+48 512 720 750</a></div>
+      <div><a href="/">Strona główna</a> · <a href="atrakcje.html">Plaże i&nbsp;atrakcje</a> · <a href="majowka.html">Majówka 2027</a> · <a href="chrzciny.html">Chrzciny</a> · <a href="stypy.html">Stypy i&nbsp;konsolacje</a> · <a href="sylwester.html">Sylwester</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a> · <a href="tel:+48512720750">+48 512 720 750</a></div>
     </div>
   </footer>
 
@@ -998,18 +972,8 @@
     <a class="btn btn-gold" href="#rezerwacja"><svg class="icon"><use href="#i-cal"/></svg> Zapytaj o&nbsp;termin</a>
   </nav>
 
-  <!-- GoatCounter analytics -->
-  <script data-goatcounter="https://gilawy.goatcounter.com/count"
-          async src="//gc.zgo.at/count.js"></script>
-
   <script>
     (function () {
-      function phCapture(eventName, props) {
-        if (window.posthog && typeof window.posthog.capture === 'function') {
-          window.posthog.capture(eventName, props || {});
-        }
-      }
-
       document.querySelectorAll('a[href^="tel:"], a[href^="sms:"], a[href^="mailto:"]').forEach(function (a) {
         a.addEventListener('click', function () {
           var method = a.getAttribute('href').split(':')[0];
@@ -1017,17 +981,9 @@
             gtag('event', 'conversion', { 'send_to': 'AW-17350584286/WjOwCJOV_b8cEN7Ps9FA' });
             gtag('event', 'komunia_kontakt', { method: method });
           }
-          phCapture('komunia_kontakt', {
-            method: method,
-            href: a.getAttribute('href'),
-            label: (a.textContent || '').trim()
-          });
-        });
-      });
-
-      document.querySelectorAll('.map-link').forEach(function (a) {
-        a.addEventListener('click', function () {
-          phCapture('klik_mapa_trasa', { strona: 'komunia', href: a.getAttribute('href') });
+          if (window.umami && typeof window.umami.track === 'function') {
+            window.umami.track('komunia-kontakt', { method: method });
+          }
         });
       });
 
@@ -1051,31 +1007,12 @@
             lbImg.alt = img.alt || '';
             lbCap.textContent = cap || '';
             lb.classList.add('open');
-            phCapture('klik_galeria_komunia', { src: img.getAttribute('src'), alt: cap });
           }
         });
       });
       if (lbClose) lbClose.addEventListener('click', closeLb);
       if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
-
-      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-        a.addEventListener('click', function () {
-          phCapture('klik_nawigacja', {
-            cel: a.getAttribute('href'),
-            label: (a.textContent || '').trim()
-          });
-        });
-      });
-
-      document.querySelectorAll('.faq details').forEach(function (det) {
-        det.addEventListener('toggle', function () {
-          if (det.open) {
-            var q = det.querySelector('summary') ? det.querySelector('summary').textContent.trim() : '';
-            phCapture('klik_faq', { pytanie: q });
-          }
-        });
-      });
     })();
   </script>
   <script defer src="assets/js/contact-form.js"></script>

@@ -1,7 +1,7 @@
 /* ===========================================================
    Agroturystyka Giławy — Obsługa formularzy kontaktowych
    Wysyłka JSON do forms-hub (https://forms.warsztatcyfrowy.pl)
-   + tracking Google Ads i PostHog wyłącznie po HTTP 200
+   + tracking Google Ads i Umami wyłącznie po HTTP 200
    =========================================================== */
 (function () {
   var PROD_ENDPOINT = "https://forms.warsztatcyfrowy.pl/api/submit/gilawy";
@@ -15,19 +15,14 @@
     return form.getAttribute("data-endpoint") || PROD_ENDPOINT;
   }
 
-  function trackSuccess(form, source, hasPhone, hasEmail) {
+  function trackSuccess(form, source) {
     var gadsEvent = form.getAttribute("data-gads-event") || "formularz_kontakt";
     if (typeof window.gtag === "function") {
       window.gtag("event", "conversion", { send_to: "AW-17350584286/WjOwCJOV_b8cEN7Ps9FA" });
       window.gtag("event", gadsEvent, { method: "form", source: source });
     }
-    if (window.posthog && typeof window.posthog.capture === "function") {
-      window.posthog.capture("wyslanie_formularza", {
-        oferta: source,
-        strona: window.location.pathname,
-        ma_telefon: hasPhone,
-        ma_email: hasEmail
-      });
+    if (window.umami && typeof window.umami.track === "function") {
+      window.umami.track("formularz-wyslany", { oferta: source, strona: window.location.pathname });
     }
   }
 
@@ -104,7 +99,7 @@
             "ok",
             "<strong>Dziękujemy!</strong> Twoje zapytanie zostało wysłane — odezwiemy się najszybciej jak to możliwe."
           );
-          trackSuccess(form, source, Boolean(phone), Boolean(email));
+          trackSuccess(form, source);
           form.reset();
           loadedAt = Date.now();
         } else {

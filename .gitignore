@@ -18,3 +18,11 @@ desktop.ini
 # (WAŻNE: nie usuwać — repo jest publikowane bezpośrednio na GitHub Pages pod gilawy.pl!)
 AGENTS.md
 seo/
+
+# Lokalne pliki operacyjne SEO / ai-auditor (nie publikować!)
+.ai-auditor.toml
+.seo-facts.yaml
+.seo-keywords.toml
+.seo/
+.reviews/
+CLAUDE.md

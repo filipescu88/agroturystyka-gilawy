@@ -79,11 +79,6 @@
         overlay.addEventListener("click", function () {
           lockAllMaps(wrap);
           wrap.classList.add("is-active");
-          if (window.posthog && typeof window.posthog.capture === "function") {
-            window.posthog.capture("aktywacja_mapy", {
-              mapa: iframe ? (iframe.getAttribute("title") || "") : ""
-            });
-          }
         });
       }
 

@@ -10,39 +10,8 @@
     gtag('config', 'AW-17350584286');
   </script>
 
-  <!-- PostHog -->
-  <script>
-    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-    posthog.init('phc_viyBh6a5u47PLYNjKdWkm2vDEg25r6kVnGtECacyVh4t', {
-      api_host: 'https://eu.i.posthog.com',
-      person_profiles: 'identified_only',
-      autocapture: true,
-      capture_pageview: true,
-      capture_pageleave: true,
-      enable_heatmaps: true,
-      capture_dead_clicks: true,
-      loaded: function (ph) {
-        try {
-          var params = new URLSearchParams(window.location.search);
-          var gclid = params.get('gclid') || params.get('gbraid') || params.get('wbraid');
-          var utmSource = params.get('utm_source');
-          var sessionProps = {};
-          if (gclid) {
-            sessionProps.from_google_ads = true;
-            sessionProps.gclid = gclid;
-          } else if (utmSource && /google|adwords|gads/i.test(utmSource)) {
-            sessionProps.from_google_ads = true;
-          }
-          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
-            if (params.get(k)) sessionProps[k] = params.get(k);
-          });
-          if (Object.keys(sessionProps).length > 0) {
-            ph.register_for_session(sessionProps);
-          }
-        } catch (e) {}
-      }
-    });
-  </script>
+  <!-- Umami Analytics (bez cookies) -->
+  <script defer src="https://warsztatcyfrowy.pl/u/script.js" data-website-id="b4838023-2fea-4980-a570-d75c85b1d879" data-host-url="https://warsztatcyfrowy.pl/u" data-domains="gilawy.pl"></script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -791,7 +760,7 @@
   <footer class="site">
     <div class="container">
       <div>© Agroturystyka&nbsp;Giławy · Giławy 75, 11-030 Giławy (gm. Purda, Warmia)</div>
-      <div><a href="/">Strona główna</a> · <a href="atrakcje.html">Plaże i&nbsp;atrakcje</a> · <a href="majowka.html">Majówka 2027</a> · <a href="komunia.html">Komunie</a> · <a href="chrzciny.html">Chrzciny</a> · <a href="stypy.html">Stypy i&nbsp;konsolacje</a> · <a href="tel:+48512720750">+48 512 720 750</a></div>
+      <div><a href="/">Strona główna</a> · <a href="atrakcje.html">Plaże i&nbsp;atrakcje</a> · <a href="majowka.html">Majówka 2027</a> · <a href="komunia.html">Komunie</a> · <a href="chrzciny.html">Chrzciny</a> · <a href="stypy.html">Stypy i&nbsp;konsolacje</a> · <a href="polityka-prywatnosci.html">Polityka prywatności</a> · <a href="tel:+48512720750">+48 512 720 750</a></div>
     </div>
   </footer>
 
@@ -805,10 +774,6 @@
     <a class="btn btn-gold" href="majowka.html">Majówka 2027</a>
     <a class="btn btn-ghost" href="#rezerwacja">Sylwester 27/28</a>
   </nav>
-
-  <!-- GoatCounter analytics -->
-  <script data-goatcounter="https://gilawy.goatcounter.com/count"
-          async src="//gc.zgo.at/count.js"></script>
 
   <script>
     (function () {
@@ -839,12 +804,6 @@
         }
       }
 
-      function phCapture(eventName, props) {
-        if (window.posthog && typeof window.posthog.capture === 'function') {
-          window.posthog.capture(eventName, props || {});
-        }
-      }
-
       document.querySelectorAll('a[href^="tel:"], a[href^="sms:"], a[href^="mailto:"]').forEach(function (a) {
         a.addEventListener('click', function () {
           var method = a.getAttribute('href').split(':')[0];
@@ -852,11 +811,9 @@
             gtag('event', 'conversion', { 'send_to': 'AW-17350584286/WjOwCJOV_b8cEN7Ps9FA' });
             gtag('event', 'sylwester_kontakt', { method: method });
           }
-          phCapture('sylwester_kontakt', {
-            method: method,
-            href: a.getAttribute('href'),
-            label: (a.textContent || '').trim()
-          });
+          if (window.umami && typeof window.umami.track === 'function') {
+            window.umami.track('sylwester-kontakt', { method: method });
+          }
         });
       });
 
@@ -881,31 +838,12 @@
             lbImg.alt = img.alt || '';
             lbCap.textContent = cap || '';
             lb.classList.add('open');
-            phCapture('klik_galeria_sylwester', { src: img.getAttribute('src'), alt: cap });
           }
         });
       });
       if (lbClose) lbClose.addEventListener('click', closeLb);
       if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
-
-      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-        a.addEventListener('click', function () {
-          phCapture('klik_nawigacja', {
-            cel: a.getAttribute('href'),
-            label: (a.textContent || '').trim()
-          });
-        });
-      });
-
-      document.querySelectorAll('.faq details').forEach(function (det) {
-        det.addEventListener('toggle', function () {
-          if (det.open) {
-            var q = det.querySelector('summary') ? det.querySelector('summary').textContent.trim() : '';
-            phCapture('klik_faq', { pytanie: q });
-          }
-        });
-      });
     })();
   </script>
   <script defer src="assets/js/contact-form.js"></script>
